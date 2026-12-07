@@ -1,0 +1,979 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>The Brand Barbershop · Waterfall, Midrand</title>
+<meta name="description" content="Pick your cut in 3D, choose your barber and book your chair on WhatsApp. The Brand Barbershop, Polofields Dr, Waterval City, Midrand.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The Brand Barbershop · Waterfall, Midrand">
+<meta property="og:description" content="Spin the 3D head, pick your cut and beard, then book your chair on WhatsApp.">
+<meta property="og:image" content="https://oratilemofokeng.github.io/the-brand-barbershop-sample/og.png">
+<meta property="og:url" content="https://oratilemofokeng.github.io/the-brand-barbershop-sample/">
+<meta name="theme-color" content="#efeae2">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bone:#efeae2;--paper:#f8f5f0;--ink:#131313;--ink2:#38362f;--muted:#76716a;--line:rgba(19,19,19,.12);
+  --red:#c8202f;--blue:#1f43c6;--wa:#1fae5b;
+  --glass:rgba(255,255,255,.56);--glass-b:rgba(255,255,255,.75);
+  --disp:'Big Shoulders Display',Impact,sans-serif;--sans:'Instrument Sans',system-ui,sans-serif;--mono:'DM Mono',ui-monospace,monospace;
+  --r:22px;--ease:cubic-bezier(.2,.8,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--bone);color:var(--ink);line-height:1.5;overflow-x:hidden}
+body.locked{overflow:hidden}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+img{max-width:100%;display:block}
+.mono{font-family:var(--mono);font-size:.78rem;letter-spacing:.04em;text-transform:uppercase}
+.wrap{width:min(1240px,92vw);margin:0 auto}
+.glass{background:var(--glass);border:1px solid var(--glass-b);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);box-shadow:0 20px 50px -20px rgba(30,25,15,.25),inset 0 1px 0 rgba(255,255,255,.8)}
+.btn{display:inline-flex;align-items:center;gap:.55em;padding:.9em 1.35em;border-radius:999px;font-weight:600;font-size:.95rem;transition:transform .25s var(--ease),background .25s,box-shadow .25s;white-space:nowrap}
+.btn:active{transform:scale(.97)}
+.btn-ink{background:var(--ink);color:#fff;box-shadow:0 10px 24px -10px rgba(0,0,0,.5)}
+.btn-ink:hover{background:#000;transform:translateY(-2px)}
+.btn-line{border:1.5px solid var(--ink)}
+.btn-line:hover{background:var(--ink);color:#fff}
+.btn-wa{background:var(--wa);color:#fff}
+.ph-tag{display:inline-block;font-family:var(--mono);font-size:.66rem;letter-spacing:.05em;text-transform:uppercase;padding:.22em .6em;border-radius:6px;background:#fff3c4;color:#6b5400;border:1px dashed #c9a500;vertical-align:middle}
+.pole{background:repeating-linear-gradient(-45deg,var(--red) 0 14px,#fff 14px 28px,var(--blue) 28px 42px,#fff 42px 56px)}
+
+/* sample bar + nav */
+.samplebar{font-family:var(--mono);font-size:.7rem;text-align:center;padding:.5em 1em;background:var(--ink);color:#d8d3ca;letter-spacing:.04em}
+.samplebar b{color:#fff;font-weight:500}
+nav.top{position:fixed;left:50%;top:44px;translate:-50% 0;z-index:40;display:flex;align-items:center;gap:6px;padding:7px 7px 7px 18px;border-radius:999px;width:min(980px,94vw);animation:navIn 1s .2s var(--ease) both}
+@keyframes navIn{from{opacity:0;translate:-50% -30px}}
+nav.top.stuck{top:12px}
+nav.top{transition:top .4s var(--ease)}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto}
+.logo-mark{width:30px;height:30px;border-radius:9px;overflow:hidden;position:relative;flex:none}
+.logo-mark i{position:absolute;inset:0;background-size:80px 80px;animation:poleSpin 2.4s linear infinite}
+@keyframes poleSpin{to{background-position:0 56px}}
+.logo b{font-family:var(--disp);font-weight:900;font-size:1.25rem;letter-spacing:.02em;line-height:1}
+.logo small{display:block;font-family:var(--mono);font-size:.6rem;color:var(--muted);letter-spacing:.06em}
+nav.top .links{display:flex;gap:2px}
+nav.top .links a{text-decoration:none;font-size:.88rem;font-weight:500;padding:.55em .9em;border-radius:999px;transition:background .2s}
+nav.top .links a:hover{background:rgba(0,0,0,.06)}
+nav.top .btn{padding:.7em 1.15em}
+@media(max-width:820px){nav.top .links{display:none}}
+
+/* intro */
+#intro{position:fixed;inset:0;z-index:100;display:grid;place-items:center;background:var(--ink);color:#fff;animation:introOut .7s 1.35s var(--ease) forwards;pointer-events:none}
+#intro .bar{position:absolute;left:0;right:0;height:16px;top:calc(50% + 70px);background-size:80px 80px;animation:poleSpin 1s linear infinite;transform-origin:left;scale:0 1;animation:barGrow 1.1s .1s var(--ease) forwards,poleSpin 1s linear infinite}
+@keyframes barGrow{to{scale:1 1}}
+#intro h1{font-family:var(--disp);font-weight:900;font-size:clamp(3rem,12vw,9rem);line-height:.85;letter-spacing:.01em;text-align:center;overflow:hidden}
+#intro h1 span{display:block;animation:up .9s var(--ease) both}
+#intro h1 span+span{font-size:.32em;letter-spacing:.3em;font-weight:600;color:#bdb7ad;animation-delay:.15s;margin-top:.4em}
+@keyframes up{from{transform:translateY(110%)}}
+@keyframes introOut{to{clip-path:inset(0 0 100% 0)}}
+#intro{clip-path:inset(0 0 0 0)}
+.no-intro #intro{display:none}
+.og .samplebar,.og .dial,.og .hs,.og .drag-hint,.og .stage-ui{display:none!important}.og nav.top{top:14px}.og .hero{padding-top:70px}.og .stage{height:560px;min-height:0}
+
+/* HERO / STYLE LAB */
+.hero{position:relative;min-height:100svh;padding:120px 0 40px;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.35;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:center}
+.stage{position:relative;height:min(78vh,760px);min-height:520px}
+.bigword{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none;font-family:var(--disp);font-weight:900;font-size:clamp(5rem,15vw,15rem);line-height:.8;text-align:center;color:transparent;-webkit-text-stroke:1.5px rgba(19,19,19,.16);text-transform:uppercase;letter-spacing:-.01em;transition:opacity .35s}
+.bigword.swap{opacity:0}
+#lab{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;cursor:grab;outline:none}
+#lab:active{cursor:grabbing}
+.fallback{position:absolute;inset:0;display:grid;place-items:center;transition:opacity .5s}
+.lab-live .fallback{opacity:0;pointer-events:none}
+.fallback svg{width:min(70%,360px);height:auto}
+.fallback p{position:absolute;bottom:10%;font-size:.8rem;color:var(--muted);text-align:center;max-width:280px}
+.lab-live .fallback p{display:none}
+.hs{position:absolute;left:0;top:0;z-index:3;display:flex;align-items:center;gap:8px;translate:-50% -50%;transition:opacity .25s;font-size:.78rem;font-weight:600;padding:5px 11px 5px 5px;border-radius:999px;opacity:0;pointer-events:none}
+.lab-live .hs.vis{opacity:1;pointer-events:auto}
+.hs i{width:20px;height:20px;border-radius:50%;background:var(--ink);position:relative;flex:none}
+.hs i::after{content:"";position:absolute;inset:-5px;border-radius:50%;border:2px solid var(--ink);animation:ping 2s infinite;opacity:0}
+@keyframes ping{0%{transform:scale(.6);opacity:.7}100%{transform:scale(1.5);opacity:0}}
+.hs.on{background:var(--ink);color:#fff}.hs.on i{background:var(--red)}
+.stage-ui{position:absolute;left:0;right:0;bottom:6px;display:flex;justify-content:center;gap:6px;z-index:3}
+.stage-ui button{font-family:var(--mono);font-size:.7rem;text-transform:uppercase;letter-spacing:.06em;padding:.6em 1em;border-radius:999px}
+.stage-ui button.on{background:var(--ink);color:#fff}
+.drag-hint{position:absolute;bottom:56px;left:50%;translate:-50% 0;font-family:var(--mono);font-size:.68rem;color:var(--muted);letter-spacing:.06em;text-transform:uppercase;display:flex;gap:8px;align-items:center;z-index:2;transition:opacity .4s;white-space:nowrap;background:rgba(255,255,255,.7);padding:.45em .9em;border-radius:999px;backdrop-filter:blur(8px)}
+.drag-hint.gone{opacity:0}
+.drag-hint svg{animation:sway 2.2s ease-in-out infinite}
+@keyframes sway{50%{transform:translateX(8px)}}
+
+.panel{border-radius:28px;padding:28px}
+.eyebrow{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.rating{display:inline-flex;align-items:center;gap:6px;font-weight:600;font-size:.85rem;padding:.35em .8em;border-radius:999px;background:#fff;border:1px solid var(--line);text-decoration:none}
+.rating .st{color:#e0a100;letter-spacing:1px}
+h1.hl{font-family:var(--disp);font-weight:900;font-size:clamp(3rem,6.2vw,5.6rem);line-height:.86;letter-spacing:.005em;text-transform:uppercase}
+.hl .w{display:inline-block;overflow:hidden;vertical-align:top;padding:.08em 0 .04em;margin:-.08em 0 -.04em}
+.hl .w>span{display:inline-block;animation:up 1s var(--ease) both}
+.hl em{font-style:normal;color:var(--red)}
+.lede{margin:14px 0 20px;color:var(--ink2);font-size:1.02rem;max-width:44ch}
+.ctl{margin-bottom:14px}
+.ctl-h{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px}
+.ctl-h .mono{color:var(--muted)}
+.ctl.flash{animation:flash 1s}
+@keyframes flash{30%{background:rgba(200,32,47,.08);border-radius:14px}}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{padding:.5em .95em;border-radius:999px;border:1.5px solid var(--line);background:rgba(255,255,255,.6);font-size:.86rem;font-weight:500;transition:all .2s var(--ease)}
+.chip:hover{border-color:var(--ink)}
+.chip[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.chip.tog[aria-pressed=true]{background:var(--red);border-color:var(--red)}
+.summary{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding-top:16px;margin-top:6px;border-top:1px dashed var(--line)}
+.summary small{display:block;color:var(--muted);font-size:.72rem;font-family:var(--mono);text-transform:uppercase;letter-spacing:.05em}
+.summary b{font-size:.95rem}
+@media(max-width:980px){
+  .hero{padding-top:100px}
+  .hero-grid{grid-template-columns:1fr;gap:6px}
+  .stage{height:58vh;min-height:380px;order:2}
+  .panel{order:3;padding:20px}
+  .hero-copy{order:1}
+}
+.hero-copy-m{display:none}
+@media(max-width:980px){.hero-copy-m{display:block;order:1;padding:0 4px}.panel .hero-copy-d{display:none}}
+
+/* marquee */
+.marquee{background:var(--ink);color:#fff;overflow:hidden;padding:16px 0;border-block:6px solid transparent;border-image:repeating-linear-gradient(-45deg,var(--red) 0 10px,#fff 10px 20px,var(--blue) 20px 30px,#fff 30px 40px) 6}
+.mq{display:flex;gap:40px;width:max-content;animation:mq 30s linear infinite;font-family:var(--disp);font-weight:800;font-size:2rem;text-transform:uppercase;letter-spacing:.02em}
+.mq span{display:flex;align-items:center;gap:40px}
+.mq span::after{content:"✂";font-size:1.2rem;color:var(--red)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+section{padding:110px 0}
+.sec-h{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:44px;flex-wrap:wrap}
+.sec-h h2{font-family:var(--disp);font-weight:900;font-size:clamp(2.6rem,6vw,5rem);line-height:.88;text-transform:uppercase}
+.sec-h p{max-width:42ch;color:var(--ink2)}
+.num{font-family:var(--mono);font-size:.75rem;color:var(--red);letter-spacing:.08em;display:block;margin-bottom:10px}
+@supports (animation-timeline:view()){
+  @media (prefers-reduced-motion:no-preference){
+    .rv{animation:rv linear both;animation-timeline:view();animation-range:entry 0% entry 45%}
+    @keyframes rv{from{opacity:0;transform:translateY(50px)}}
+  }
+}
+
+/* statement */
+.statement{padding:130px 0}
+.statement p{font-family:var(--disp);font-weight:800;font-size:clamp(2.2rem,5.4vw,4.6rem);line-height:.98;text-transform:uppercase;max-width:20ch}
+.statement p span{color:rgba(19,19,19,.14);transition:color .3s}
+.statement p span.on{color:var(--ink)}
+.statement p span.on.r{color:var(--red)}
+
+/* menu board */
+.board{background:#161616;color:#f1ede6;border-radius:28px;padding:clamp(22px,4vw,48px);position:relative;overflow:hidden;box-shadow:0 40px 80px -40px rgba(0,0,0,.6)}
+.board::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.025) 0 2px,transparent 2px 22px);pointer-events:none}
+.board-top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;border-bottom:1px solid rgba(255,255,255,.15);padding-bottom:18px;margin-bottom:22px;position:relative}
+.board-top h3{font-family:var(--disp);font-weight:900;font-size:2rem;letter-spacing:.06em;text-transform:uppercase}
+.board-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,4vw,48px);position:relative}
+@media(max-width:860px){.board-cols{grid-template-columns:1fr}}
+.board h4{font-family:var(--mono);font-weight:500;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:#ff6b77;margin-bottom:10px}
+.row{display:flex;align-items:baseline;gap:10px;width:100%;text-align:left;padding:11px 0;border-bottom:1px dashed rgba(255,255,255,.12);color:inherit;transition:padding .25s var(--ease),color .2s}
+.row:hover{padding-left:8px;color:#fff}
+.row .n{font-family:var(--disp);font-weight:800;font-size:1.45rem;text-transform:uppercase;letter-spacing:.02em}
+.row .dots{flex:1;border-bottom:2px dotted rgba(255,255,255,.25);translate:0 -6px}
+.row .p{font-family:var(--mono);font-size:.9rem;color:#bdb7ad}
+.row .bk{font-family:var(--mono);font-size:.62rem;text-transform:uppercase;letter-spacing:.06em;color:#161616;background:#f1ede6;border-radius:999px;padding:.3em .7em;opacity:0;transition:opacity .2s}
+.row:hover .bk,.row:focus-visible .bk{opacity:1}
+@media(hover:none){.row .bk{opacity:1}}
+.board-note{margin-top:22px;font-size:.82rem;color:#a9a39a;position:relative}
+
+/* kids */
+.kids{background:var(--paper);position:relative;overflow:hidden}
+.kids-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+@media(max-width:900px){.kids-grid{grid-template-columns:1fr}}
+.kids-art{position:relative;aspect-ratio:1/1.05;border-radius:32px;overflow:hidden;background:var(--blue);display:grid;place-items:center}
+.kids-art .stripe{position:absolute;inset:-40%;background-size:80px 80px;opacity:.9;animation:poleSpin 6s linear infinite;rotate:0deg}
+.kids-art .card{position:relative;z-index:1;border-radius:24px;padding:24px;width:78%;text-align:center}
+.kids-art .card b{font-family:var(--disp);font-weight:900;font-size:clamp(2.6rem,6vw,4.4rem);line-height:.85;display:block;text-transform:uppercase}
+.kids-art .card span{font-size:.85rem;color:var(--ink2)}
+.kid-steps{display:grid;gap:12px;margin:24px 0}
+.kid-step{display:flex;gap:16px;padding:18px;border-radius:18px;background:#fff;border:1px solid var(--line)}
+.kid-step .k{font-family:var(--disp);font-weight:900;font-size:2rem;line-height:1;color:var(--red);width:34px;flex:none}
+.kid-step b{display:block}
+.kid-step span{color:var(--ink2);font-size:.92rem}
+.said{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.said span{font-size:.8rem;padding:.35em .8em;border-radius:999px;background:var(--bone);border:1px solid var(--line)}
+
+/* automation */
+.auto-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:50px;align-items:center}
+@media(max-width:900px){.auto-grid{grid-template-columns:1fr}}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:22px 0}
+.tab{padding:.65em 1.1em;border-radius:999px;border:1.5px solid var(--line);font-weight:600;font-size:.88rem}
+.tab[aria-selected=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.feat{display:grid;gap:10px}
+.feat div{display:flex;gap:12px;align-items:flex-start;font-size:.95rem;color:var(--ink2)}
+.feat div::before{content:"";width:10px;height:10px;border-radius:3px;background:var(--red);margin-top:.45em;flex:none}
+.phone{width:min(360px,100%);margin:0 auto;border-radius:44px;background:#0d0d0d;padding:12px;box-shadow:0 50px 80px -40px rgba(0,0,0,.55)}
+.screen{border-radius:34px;overflow:hidden;background:#e9e2d6;height:600px;display:flex;flex-direction:column}
+.wa-head{background:#1f2c33;color:#fff;display:flex;align-items:center;gap:10px;padding:14px 16px 12px}
+.wa-av{width:36px;height:36px;border-radius:50%;overflow:hidden;position:relative;flex:none}
+.wa-av i{position:absolute;inset:0;background-size:60px 60px}
+.wa-head b{font-size:.92rem;display:block}
+.wa-head small{font-size:.72rem;color:#9fb0b8}
+.thread{flex:1;overflow-y:auto;padding:14px 12px;display:flex;flex-direction:column;gap:7px;background:#e9e2d6 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40'%3E%3Cpath d='M20 8l3 6-3 6-3-6z' fill='%23000' opacity='.035'/%3E%3C/svg%3E")}
+.msg{max-width:84%;padding:7px 10px 18px;border-radius:10px;font-size:.84rem;line-height:1.38;position:relative;white-space:pre-line;animation:pop .35s var(--ease) both;box-shadow:0 1px 1px rgba(0,0,0,.08)}
+.msg time{position:absolute;right:8px;bottom:3px;font-size:.62rem;color:#7a8388}
+.msg.in{background:#fff;align-self:flex-start;border-top-left-radius:2px}
+.msg.out{background:#d9fdd3;align-self:flex-end;border-top-right-radius:2px}
+.msg.out time::after{content:" ✓✓";color:#53bdeb}
+.msg .auto{display:block;font-family:var(--mono);font-size:.6rem;color:var(--red);letter-spacing:.04em;text-transform:uppercase;margin-bottom:3px}
+.sys{align-self:center;font-size:.68rem;background:#fff8e1;color:#5f5a4a;padding:4px 10px;border-radius:8px;animation:pop .35s both;text-transform:uppercase;font-family:var(--mono);letter-spacing:.04em}
+.typing{align-self:flex-start;background:#fff;border-radius:10px;padding:10px 12px;display:flex;gap:4px}
+.typing i{width:6px;height:6px;border-radius:50%;background:#9aa3a8;animation:tp 1s infinite}
+.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes tp{30%{transform:translateY(-4px);opacity:.5}}
+@keyframes pop{from{opacity:0;transform:translateY(10px) scale(.97)}}
+.wa-foot{background:#f0f2f5;padding:8px 10px;display:flex;gap:8px;align-items:center}
+.wa-foot span{flex:1;background:#fff;border-radius:999px;padding:9px 14px;font-size:.8rem;color:#8a9399}
+.wa-foot i{width:38px;height:38px;border-radius:50%;background:var(--wa);flex:none}
+.phone-note{text-align:center;font-size:.78rem;color:var(--muted);margin-top:14px}
+
+/* lookbook */
+.look{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+@media(max-width:900px){.look{grid-template-columns:repeat(2,1fr)}}
+.lk{position:relative;aspect-ratio:3/4;border-radius:20px;overflow:hidden;background:#e4ded4;border:1px solid var(--line);cursor:zoom-in;text-align:left;display:block;width:100%}
+.lk img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
+.lk:hover img{transform:scale(1.05)}
+.lk .cap{position:absolute;left:10px;right:10px;bottom:10px;padding:9px 12px;border-radius:14px;font-size:.82rem;font-weight:600}
+.lk .cap small{display:block;font-family:var(--mono);font-weight:400;font-size:.62rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.lk.ph{cursor:default;display:grid;place-items:center;background:repeating-linear-gradient(-45deg,#e8e2d8 0 12px,#e2dbd0 12px 24px)}
+.lk.ph div{text-align:center;padding:16px;font-size:.85rem;color:var(--ink2)}
+.lk.ph svg{margin:0 auto 10px;opacity:.6}
+
+/* visit */
+.visit-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:24px}
+@media(max-width:900px){.visit-grid{grid-template-columns:1fr}}
+.vcard{border-radius:28px;padding:30px;background:#fff;border:1px solid var(--line)}
+.vrow{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid var(--line);align-items:flex-start;text-align:left;width:100%}
+.vrow:last-of-type{border:0}
+.vrow svg{flex:none;margin-top:2px}
+.vrow small{display:block;font-family:var(--mono);font-size:.66rem;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+.vrow b{font-weight:600}
+a.vrow,button.vrow{text-decoration:none;transition:padding .25s var(--ease)}
+a.vrow:hover,button.vrow:hover{padding-left:6px}
+.hours{width:100%;border-collapse:collapse;font-size:.88rem;margin-top:6px}
+.hours td{padding:5px 0;border-bottom:1px dashed var(--line)}
+.hours td:last-child{text-align:right;font-family:var(--mono);font-size:.78rem}
+.map{border-radius:28px;overflow:hidden;min-height:420px;border:1px solid var(--line);background:#ddd6ca;position:relative}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(.6) contrast(1.05)}
+
+/* footer */
+footer{background:var(--ink);color:#d6d1c8;padding:80px 0 30px;position:relative;overflow:hidden}
+.f-grid{display:grid;grid-template-columns:1.3fr repeat(3,1fr);gap:30px}
+@media(max-width:860px){.f-grid{grid-template-columns:1fr 1fr}}
+footer h5{font-family:var(--mono);font-weight:500;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:#8d877e;margin-bottom:12px}
+footer ul{list-style:none;display:grid;gap:6px}
+footer li button,footer li a{color:#efeae2;text-decoration:none;font-size:.92rem;transition:color .2s,padding .2s;text-align:left}
+footer li button:hover,footer li a:hover{color:#fff;padding-left:4px}
+.f-word{font-family:var(--disp);font-weight:900;font-size:clamp(4rem,17vw,16rem);line-height:.8;text-transform:uppercase;margin-top:60px;background:linear-gradient(180deg,#efeae2 0%,rgba(239,234,226,.05) 85%);-webkit-background-clip:text;background-clip:text;color:transparent;letter-spacing:-.01em;white-space:nowrap}
+.f-base{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.76rem;color:#8d877e;border-top:1px solid rgba(255,255,255,.1);padding-top:20px;margin-top:10px}
+
+/* speed dial */
+.dial{position:fixed;right:18px;bottom:18px;z-index:45;display:flex;flex-direction:column;align-items:flex-end;gap:8px}
+.dial-items{display:flex;flex-direction:column;align-items:flex-end;gap:8px}
+.dial-item{display:flex;align-items:center;gap:10px;padding:8px 14px 8px 8px;border-radius:999px;text-decoration:none;font-weight:600;font-size:.88rem;opacity:0;translate:0 14px;pointer-events:none;transition:opacity .3s var(--ease),translate .3s var(--ease)}
+.dial-item small{display:block;font-weight:400;font-size:.7rem;color:var(--muted)}
+.dial-item .ic{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--ink);color:#fff;flex:none}
+.dial-item.wa .ic{background:var(--wa)}
+.dial.open .dial-item{opacity:1;translate:0 0;pointer-events:auto}
+.dial.open .dial-item:nth-child(2){transition-delay:.05s}.dial.open .dial-item:nth-child(1){transition-delay:.1s}
+.dial-btn{display:flex;align-items:center;gap:10px;padding:8px 8px 8px 18px;border-radius:999px;font-weight:600}
+.dial-btn .plus{width:40px;height:40px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-size:1.4rem;transition:rotate .3s var(--ease)}
+.dial.open .plus{rotate:45deg}
+@media(max-width:600px){.dial-btn .lbl{display:none}.dial-btn{padding:6px}}
+
+/* overlays */
+.ov{position:fixed;inset:0;z-index:60;background:rgba(15,13,10,.45);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);display:grid;place-items:center;opacity:0;pointer-events:none;transition:opacity .3s}
+.ov.open{opacity:1;pointer-events:auto}
+.modal{width:min(620px,94vw);max-height:90svh;overflow:auto;border-radius:30px;padding:28px;background:rgba(248,245,240,.88);translate:0 30px;transition:translate .4s var(--ease)}
+.ov.open .modal{translate:0 0}
+@media(max-width:600px){.ov{place-items:end center}.modal{width:100%;border-radius:28px 28px 0 0;max-height:92svh;padding:22px 18px calc(22px + env(safe-area-inset-bottom))}}
+.m-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.m-head h3{font-family:var(--disp);font-weight:900;font-size:2rem;text-transform:uppercase;line-height:1}
+.x{width:38px;height:38px;border-radius:50%;background:rgba(0,0,0,.07);font-size:1.2rem}
+.prog{height:5px;border-radius:5px;background:rgba(0,0,0,.08);overflow:hidden;margin-bottom:20px}
+.prog i{display:block;height:100%;width:25%;background:linear-gradient(90deg,var(--red),var(--blue));transition:width .4s var(--ease)}
+.step{display:none}.step.on{display:block;animation:pop .35s both}
+.step h4{font-size:1.15rem;margin-bottom:4px}
+.step .sub{color:var(--muted);font-size:.85rem;margin-bottom:14px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+@media(max-width:420px){.opts{grid-template-columns:1fr}}
+.opt{display:flex;align-items:center;gap:10px;padding:12px 14px;border-radius:14px;border:1.5px solid var(--line);background:#fff;text-align:left;font-size:.9rem;font-weight:500;transition:border-color .2s}
+.opt .bx{width:18px;height:18px;border-radius:5px;border:1.5px solid #aaa;flex:none;display:grid;place-items:center;transition:all .2s}
+.opt.rad .bx{border-radius:50%}
+.opt[aria-pressed=true]{border-color:var(--ink)}
+.opt[aria-pressed=true] .bx{background:var(--red);border-color:var(--red)}
+.opt[aria-pressed=true] .bx::after{content:"";width:6px;height:10px;border:solid #fff;border-width:0 2px 2px 0;rotate:45deg;translate:0 -1px}
+.opt.rad[aria-pressed=true] .bx::after{width:6px;height:6px;border:0;border-radius:50%;background:#fff;rotate:0deg;translate:0 0}
+.opt small{display:block;font-weight:400;font-size:.72rem;color:var(--muted)}
+.count{font-family:var(--mono);font-size:.72rem;color:var(--muted);margin-top:8px}
+.carry{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:12px 14px;border-radius:14px;background:var(--ink);color:#fff;margin-bottom:12px;font-size:.86rem}
+.carry small{display:block;font-family:var(--mono);font-size:.62rem;color:#a9a39a;text-transform:uppercase;letter-spacing:.06em}
+.carry button{font-size:.75rem;padding:.4em .8em;border-radius:999px;border:1px solid rgba(255,255,255,.3)}
+.field{display:block;margin-bottom:12px}
+.field span{display:block;font-size:.8rem;font-weight:600;margin-bottom:5px}
+.field input,.field textarea{width:100%;font:inherit;font-size:16px;padding:12px 14px;border-radius:14px;border:1.5px solid var(--line);background:#fff;outline:none}
+.field input:focus,.field textarea:focus{border-color:var(--ink)}
+.other-box{margin-top:8px;display:none}.other-box.on{display:block}
+.days{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;scrollbar-width:none}
+.day{flex:none;width:62px;padding:10px 0;border-radius:14px;border:1.5px solid var(--line);background:#fff;text-align:center}
+.day small{display:block;font-family:var(--mono);font-size:.62rem;text-transform:uppercase;color:var(--muted)}
+.day b{font-family:var(--disp);font-size:1.6rem;line-height:1}
+.day[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}.day[aria-pressed=true] small{color:#bbb}
+.times{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:12px}
+.time{padding:9px 0;border-radius:10px;border:1.5px solid var(--line);background:#fff;font-family:var(--mono);font-size:.8rem}
+.time[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+.time:disabled{opacity:.3;text-decoration:line-through;cursor:not-allowed}
+.preview{white-space:pre-line;background:#d9fdd3;border-radius:14px;padding:14px;font-size:.88rem;margin:10px 0;border-top-right-radius:3px}
+.m-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:20px;flex-wrap:wrap}
+.err{color:var(--red);font-size:.82rem;min-height:1.2em;flex-basis:100%}
+.m-note{font-size:.75rem;color:var(--muted);margin-top:10px}
+
+.sheet-list{display:grid;gap:8px}
+.sheet-list a,.sheet-list button{display:flex;gap:14px;align-items:center;padding:14px 16px;border-radius:16px;background:#fff;border:1px solid var(--line);text-decoration:none;font-weight:600;text-align:left;width:100%}
+.sheet-list small{display:block;font-weight:400;color:var(--muted);font-size:.78rem}
+
+/* lightbox */
+#lb{position:fixed;inset:0;z-index:70;background:rgba(10,9,8,.94);display:none;touch-action:none}
+#lb.open{display:block}
+#lb .stagebox{position:absolute;inset:0;display:grid;place-items:center;overflow:hidden}
+#lb img{max-width:92vw;max-height:80vh;border-radius:14px;user-select:none;-webkit-user-drag:none;transition:transform .15s}
+#lb.dragging img{transition:none}
+#lb .tb{position:absolute;left:50%;bottom:22px;translate:-50% 0;display:flex;gap:6px;padding:6px;border-radius:999px;background:rgba(255,255,255,.12);backdrop-filter:blur(12px);color:#fff;align-items:center}
+#lb .tb button{width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.1);font-size:1.1rem}
+#lb .tb span{font-family:var(--mono);font-size:.8rem;min-width:52px;text-align:center}
+#lb .cl{position:absolute;top:16px;right:16px;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.12);color:#fff;font-size:1.3rem}
+#lb .nv{position:absolute;top:50%;translate:0 -50%;width:48px;height:48px;border-radius:50%;background:rgba(255,255,255,.12);color:#fff;font-size:1.3rem}
+#lb .pv{left:14px}#lb .nx{right:14px}
+#lb .lbcap{position:absolute;top:22px;left:20px;color:#fff;font-size:.9rem}
+#lb .lbcap small{display:block;font-family:var(--mono);font-size:.65rem;color:#aaa;text-transform:uppercase}
+
+.toast{position:fixed;left:50%;bottom:90px;translate:-50% 20px;z-index:90;background:var(--ink);color:#fff;padding:.75em 1.2em;border-radius:999px;font-size:.88rem;font-weight:500;opacity:0;pointer-events:none;transition:all .3s var(--ease)}
+.toast.on{opacity:1;translate:-50% 0}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
+  #intro{display:none}
+  .mq{animation:none;flex-wrap:wrap;width:auto;justify-content:center}
+}
+</style>
+</head>
+<body>
+<div id="intro" aria-hidden="true"><h1><span>The Brand</span><span>Barbershop · Waterfall</span></h1><div class="bar pole"></div></div>
+
+<div class="samplebar">Free sample by <b>ISO Ltd</b> for The Brand Barbershop · anything marked <b>placeholder</b> is ready to swap</div>
+
+<nav class="top glass" id="nav">
+  <a class="logo" href="#top" aria-label="The Brand Barbershop home"><span class="logo-mark"><i class="pole"></i></span><span><b>THE BRAND</b><small>BARBERSHOP · WATERFALL</small></span></a>
+  <div class="links"><a href="#lab-sec">Style Lab</a><a href="#menu">Menu</a><a href="#kids">Kids</a><a href="#auto">Bookings</a><a href="#visit">Visit</a></div>
+  <button class="btn btn-ink" data-book>Book a chair</button>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap hero-grid" id="lab-sec">
+    <div class="hero-copy-m">
+      <div class="eyebrow"><a class="rating" href="https://www.google.com/maps/search/?api=1&query=The+Brand+Barbershop+Waterfall+Polofields+Dr+Midrand" target="_blank" rel="noopener"><span class="st">★★★★★</span> 4.8 · 181 Google reviews</a></div>
+      <h1 class="hl"><span class="w"><span>Pick</span></span> <span class="w"><span>your</span></span> <span class="w"><span>cut.</span></span><br><span class="w"><span><em>Book</em></span></span> <span class="w"><span>the</span></span> <span class="w"><span>chair.</span></span></h1>
+    </div>
+    <div class="stage" id="stage">
+      <div class="bigword" id="bigword">Skin fade</div>
+      <div class="fallback" aria-hidden="true">
+        <svg viewBox="0 0 200 240"><path d="M100 18c-42 0-66 30-66 72 0 24 6 44 16 58 10 15 26 30 50 30s40-15 50-30c10-14 16-34 16-58 0-42-24-72-66-72z" fill="#cbb8a3"/><path d="M36 86c0-44 26-70 64-70s64 26 64 70c-6-14-12-26-20-30-14-6-30-8-44-8s-30 2-44 8c-8 4-14 16-20 30z" fill="#181512"/><rect x="78" y="176" width="44" height="34" fill="#c1ad98"/><path d="M20 240c6-30 40-44 80-44s74 14 80 44z" fill="#181818"/><rect x="76" y="196" width="48" height="6" fill="#c8202f"/></svg>
+        <p>3D preview is not available on this device. Your picks still carry into the booking.</p>
+      </div>
+      <canvas id="lab" tabindex="0" aria-label="3D head preview. Drag to spin. Use the style buttons to change the cut."></canvas>
+      <div class="drag-hint" id="hint"><svg width="26" height="14" viewBox="0 0 26 14" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 7h24M6 2 1 7l5 5M20 2l5 5-5 5"/></svg> Drag to spin · tap a dot</div>
+      <button class="hs glass" data-zone="top"><i></i>Top</button>
+      <button class="hs glass" data-zone="sides"><i></i>Fade</button>
+      <button class="hs glass" data-zone="part"><i></i>Part</button>
+      <button class="hs glass" data-zone="beard"><i></i>Beard</button>
+      <div class="stage-ui"><button class="glass on" data-view="front">Front</button><button class="glass" data-view="side">Side</button><button class="glass" data-view="back">Back</button></div>
+    </div>
+
+    <div class="panel glass">
+      <div class="hero-copy-d">
+        <div class="eyebrow"><a class="rating" href="https://www.google.com/maps/search/?api=1&query=The+Brand+Barbershop+Waterfall+Polofields+Dr+Midrand" target="_blank" rel="noopener"><span class="st">★★★★★</span> 4.8 · 181 Google reviews</a><span class="mono" style="color:var(--muted)">Waterval City, Midrand</span></div>
+        <h1 class="hl"><span class="w"><span>Pick</span></span> <span class="w"><span>your</span></span> <span class="w"><span>cut.</span></span><br><span class="w"><span><em>Book</em></span></span> <span class="w"><span>the</span></span> <span class="w"><span>chair.</span></span></h1>
+        <p class="lede">Spin the head, try a fade, a beard or a hard part, then book that exact look with the barber you want. It lands on WhatsApp, ready to send.</p>
+      </div>
+      <div class="ctl" id="ctl-cut"><div class="ctl-h"><b>Cut</b><span class="mono">01</span></div><div class="chips" data-group="cut"></div></div>
+      <div class="ctl" id="ctl-beard"><div class="ctl-h"><b>Beard</b><span class="mono">02</span></div><div class="chips" data-group="beard"></div></div>
+      <div class="ctl" id="ctl-extra"><div class="ctl-h"><b>Extras</b><span class="mono">03</span></div><div class="chips">
+        <button class="chip tog" data-tog="part" aria-pressed="false">Hard part</button>
+        <button class="chip tog" data-tog="lineup" aria-pressed="true">Sharp line-up</button>
+        <button class="chip tog" data-tog="kid" aria-pressed="false">Kid size</button>
+      </div></div>
+      <div class="summary"><div><small>Your look</small><b id="look-sum">Skin fade · Boxed beard</b></div><button class="btn btn-ink" data-book="lab">Book this cut →</button></div>
+    </div>
+  </div>
+</header>
+
+<div class="marquee" aria-hidden="true"><div class="mq"><span>Skin fades</span><span>Tapers</span><span>Beard shape-ups</span><span>Kids' cuts</span><span>Line-ups</span><span>360 waves</span><span>Hard parts</span><span>Skin fades</span><span>Tapers</span><span>Beard shape-ups</span><span>Kids' cuts</span><span>Line-ups</span><span>360 waves</span><span>Hard parts</span></div></div>
+
+<section class="statement"><div class="wrap"><span class="num">THE BRAND WAY</span><p id="fill">Pick the cut. Pick your barber. Get a confirmation straight away and a reminder before your chair is ready.</p></div></section>
+
+<section id="menu" style="padding-top:20px"><div class="wrap">
+  <div class="sec-h rv"><div><span class="num">01 · SERVICE MENU</span><h2>The board</h2></div><p>Tap any service to book it. Prices are placeholders until the shop shares the real menu.</p></div>
+  <div class="board rv">
+    <div class="board-top"><h3>The Brand · Menu</h3><span class="ph-tag">Placeholder prices</span></div>
+    <div class="board-cols" id="board"></div>
+    <p class="board-note">Service list is a draft for the shop to confirm, add to or remove from.</p>
+  </div>
+</div></section>
+
+<section class="kids" id="kids"><div class="wrap kids-grid">
+  <div class="kids-art rv"><div class="stripe pole"></div><div class="card glass"><b>Little<br>legends</b><span>Kids' cuts at The Brand</span></div></div>
+  <div class="rv">
+    <span class="num">02 · KIDS' CUTS</span>
+    <h2 style="font-family:var(--disp);font-weight:900;font-size:clamp(2.6rem,6vw,4.8rem);line-height:.88;text-transform:uppercase">First cut or fresh fade, they're in good hands</h2>
+    <p style="margin-top:14px;color:var(--ink2)">Customers on Google mention kids' cuts, a friendly team and skilful barbers. Booking ahead means less waiting around for small people.</p>
+    <div class="said"><span>Kids' cuts</span><span>Friendly team</span><span>Skilful barbers</span></div>
+    <div class="kid-steps">
+      <div class="kid-step"><span class="k">1</span><div><b>Book a slot that suits them</b><span>Pick a time around school or naps, and you'll get a reminder the day before.</span></div></div>
+      <div class="kid-step"><span class="k">2</span><div><b>Show the barber the style</b><span>Use the Style Lab with Kid size on, or add a photo when the WhatsApp chat opens.</span></div></div>
+      <div class="kid-step"><span class="k">3</span><div><b>Add a note for the barber</b><span>First cut, sensitive ears or a fidgety one? Say so in the booking and the barber knows before you arrive.</span></div></div>
+    </div>
+    <div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn btn-ink" data-book="kids">Book a kids' cut</button><button class="btn btn-line" id="kid-try">Try Kid size in 3D</button></div>
+  </div>
+</div></section>
+
+<section id="auto"><div class="wrap auto-grid">
+  <div class="rv">
+    <span class="num">03 · AFTER YOU BOOK</span>
+    <h2 style="font-family:var(--disp);font-weight:900;font-size:clamp(2.6rem,6vw,4.8rem);line-height:.88;text-transform:uppercase">Booked. Confirmed. Reminded.</h2>
+    <p style="margin-top:14px;color:var(--ink2)">Every booking gets a WhatsApp confirmation straight away and reminders before the appointment. When the barbers are busy with clients, new messages still get an instant, friendly reply.</p>
+    <div class="tabs" role="tablist">
+      <button class="tab" role="tab" aria-selected="true" data-tab="confirm">Confirmation</button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="remind">Reminders</button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="busy">Busy-hour reply</button>
+    </div>
+    <div class="feat">
+      <div>Confirmation sent the moment a booking comes in, with the service, barber, day and time.</div>
+      <div>A reminder the evening before and an hour before, with a one-tap way to move the time.</div>
+      <div>Instant replies during busy hours, so every enquiry gets an answer and a way to book.</div>
+    </div>
+    <p class="m-note" id="auto-src">Showing an example booking. Make your own booking above and this phone updates with it.</p>
+  </div>
+  <div class="rv">
+    <div class="phone"><div class="screen">
+      <div class="wa-head"><span class="wa-av"><i class="pole"></i></span><div><b>The Brand Barbershop</b><small>Business account</small></div></div>
+      <div class="thread" id="thread" data-lenis-prevent></div>
+      <div class="wa-foot"><span>Message</span><i></i></div>
+    </div></div>
+    <p class="phone-note">Mock-up. Message wording is a draft for the shop to approve.</p>
+  </div>
+</div></section>
+
+<section id="looks" style="padding-top:20px"><div class="wrap">
+  <div class="sec-h rv"><div><span class="num">04 · LOOKBOOK</span><h2>Styles to start from</h2></div><p>Rendered from the Style Lab above. Tap to zoom. The shop's own photos of real cuts go here once they share them.</p></div>
+  <div class="look" id="look"></div>
+</div></section>
+
+<section id="visit"><div class="wrap">
+  <div class="sec-h rv"><div><span class="num">05 · VISIT</span><h2>Find the chair</h2></div><p>Polofields Dr, Waterval City, Midrand. Tap the address for directions or the number to call.</p></div>
+  <div class="visit-grid">
+    <div class="vcard rv">
+      <a class="vrow" href="https://www.google.com/maps/search/?api=1&query=The+Brand+Barbershop+Waterfall+Polofields+Dr+Waterval+City+Midrand+2090" target="_blank" rel="noopener"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><div><small>Address · tap for directions</small><b>Polofields Dr, Waterval City, Midrand, 2090</b></div></a>
+      <button class="vrow" data-phone><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><div><small>Phone · call or copy</small><b>011 568 6783</b></div></button>
+      <div class="vrow"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div style="flex:1"><small>Hours</small><b>Opens 8:30 am</b> <span class="ph-tag">Full hours placeholder</span>
+        <table class="hours"><tr><td>Mon to Fri</td><td>08:30 to __:__</td></tr><tr><td>Saturday</td><td>__:__ to __:__</td></tr><tr><td>Sunday</td><td>__:__ to __:__</td></tr></table></div></div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px"><button class="btn btn-ink" data-book>Book a chair</button><a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&query=The+Brand+Barbershop+Waterfall+Polofields+Dr+Waterval+City+Midrand+2090" target="_blank" rel="noopener">Get directions</a></div>
+    </div>
+    <div class="map rv"><iframe loading="lazy" title="Map to The Brand Barbershop" src="https://www.google.com/maps?q=The+Brand+Barbershop+Waterfall,+Polofields+Dr,+Waterval+City,+Midrand&output=embed"></iframe></div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <div class="f-grid" id="fgrid">
+    <div><a class="logo" href="#top" style="color:#fff"><span class="logo-mark"><i class="pole"></i></span><span><b>THE BRAND</b><small style="color:#8d877e">BARBERSHOP · WATERFALL</small></span></a>
+      <p style="margin-top:16px;font-size:.88rem;max-width:30ch">Polofields Dr, Waterval City, Midrand, 2090<br><button data-phone style="color:#fff;text-decoration:underline">011 568 6783</button></p></div>
+  </div>
+  <div class="f-word">The Brand</div>
+  <div class="f-base"><span>© 2026 The Brand Barbershop · Waterfall</span><span>Sample website by ISO Ltd · Johannesburg</span></div>
+</div></footer>
+
+<div class="dial" id="dial">
+  <div class="dial-items">
+    <a class="dial-item glass wa" id="dial-wa" target="_blank" rel="noopener"><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14c-.2.6-1.3 1.2-1.8 1.2s-1 .3-3.4-.7a11 11 0 0 1-4.4-3.9c-.4-.6-1-1.7-1-2.9 0-1.2.6-1.8.9-2.1.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.8-.1 1.5z"/></svg></span><span>WhatsApp<small>Chat to book</small></span></a>
+  <button class="dial-item glass" data-phone><span class="ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span><span>Call<small>011 568 6783</small></span></button>
+    <a class="dial-item glass" href="https://www.google.com/maps/search/?api=1&query=The+Brand+Barbershop+Waterfall+Polofields+Dr+Waterval+City+Midrand+2090" target="_blank" rel="noopener"><span class="ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/></svg></span><span>Directions<small>Waterval City, Midrand</small></span></a>
+  </div>
+  <button class="dial-btn glass" id="dial-btn" aria-expanded="false"><span class="lbl">Contact us</span><span class="plus">+</span></button>
+</div>
+
+<!-- booking wizard -->
+<div class="ov" id="bk" data-lenis-prevent role="dialog" aria-modal="true" aria-labelledby="bk-t">
+  <div class="modal glass">
+    <div class="m-head"><h3 id="bk-t">Book a chair</h3><button class="x" data-close aria-label="Close">×</button></div>
+    <div class="prog"><i id="bk-prog"></i></div>
+    <div class="step on" data-s="1">
+      <h4>What are you in for?</h4><p class="sub">Pick one or more.</p>
+      <div class="carry" id="carry"><div><small>From the Style Lab</small><span id="carry-txt"></span></div><button id="carry-x">Remove</button></div>
+      <div class="opts" id="svc-opts"></div>
+      <div class="other-box" id="svc-other"><label class="field"><span>Tell us what you need</span><input id="svc-other-in" placeholder="e.g. eyebrow tidy, colour"></label></div>
+      <p class="count" id="svc-count">0 selected</p>
+    </div>
+    <div class="step" data-s="2">
+      <h4>Pick your barber</h4><p class="sub">Placeholder names until the team shares theirs.</p>
+      <div class="opts" id="barber-opts"></div>
+    </div>
+    <div class="step" data-s="3">
+      <h4>Day and time</h4><p class="sub">Example slots from 8:30 am. Real slots follow the shop's hours once confirmed.</p>
+      <div class="days" id="days"></div>
+      <div class="times" id="times"></div>
+    </div>
+    <div class="step" data-s="4">
+      <h4>Last bit</h4><p class="sub">This message opens in WhatsApp, ready to send.</p>
+      <label class="field"><span>Your name</span><input id="bk-name" autocomplete="given-name" placeholder="Your name"></label>
+      <label class="field"><span>Note for the barber (optional)</span><textarea id="bk-note" rows="2" placeholder="First cut, keep the top long, etc."></textarea></label>
+      <div class="preview" id="bk-prev"></div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn btn-line" id="bk-copy">Copy message</button><a class="btn btn-wa" id="bk-wa" target="_blank" rel="noopener">Open WhatsApp</a></div>
+      <p class="m-note">You choose the chat when WhatsApp opens. <span class="ph-tag">Shop WhatsApp number placeholder</span></p>
+    </div>
+    <div class="m-foot"><p class="err" id="bk-err" aria-live="polite"></p><button class="btn btn-line" id="bk-back">Back</button><button class="btn btn-ink" id="bk-next">Continue</button></div>
+  </div>
+</div>
+
+<!-- phone sheet -->
+<div class="ov" id="ph" data-lenis-prevent role="dialog" aria-modal="true" aria-labelledby="ph-t">
+  <div class="modal glass" style="width:min(420px,94vw)">
+    <div class="m-head"><h3 id="ph-t">011 568 6783</h3><button class="x" data-close aria-label="Close">×</button></div>
+    <div class="sheet-list">
+      <a href="tel:+27115686783"><span>📞</span><span>Call now<small>Landline, Waterfall shop</small></span></a>
+      <button id="copy-num"><span>📋</span><span>Copy number<small>011 568 6783</small></span></button>
+      <a id="ph-wa" target="_blank" rel="noopener"><span>💬</span><span>WhatsApp instead<small>Send a booking message</small></span></a>
+    </div>
+  </div>
+</div>
+
+<!-- lightbox -->
+<div id="lb" data-lenis-prevent role="dialog" aria-modal="true" aria-label="Image viewer">
+  <div class="stagebox" id="lb-stage"><img id="lb-img" alt=""></div>
+  <div class="lbcap" id="lb-cap"></div>
+  <button class="cl" id="lb-x" aria-label="Close">×</button>
+  <button class="nv pv" id="lb-p" aria-label="Previous">‹</button><button class="nv nx" id="lb-n" aria-label="Next">›</button>
+  <div class="tb"><button id="lb-m" aria-label="Zoom out">−</button><span id="lb-pct">100%</span><button id="lb-pl" aria-label="Zoom in">+</button></div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script>
+/* ===== config ===== */
+const WA_NUMBER=''; // PLACEHOLDER: the shop's WhatsApp number, e.g. '2771xxxxxxx'. Empty = visitor picks the chat.
+const SHOP='The Brand Barbershop';
+const MAPS='https://www.google.com/maps/search/?api=1&query=The+Brand+Barbershop+Waterfall+Polofields+Dr+Waterval+City+Midrand+2090';
+const waLink=t=>'https://wa.me/'+WA_NUMBER+'?text='+encodeURIComponent(t);
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const OG=location.search.includes('og');
+if(OG||RM||sessionStorage.getItem('tb-intro'))document.documentElement.classList.add('no-intro');
+sessionStorage.setItem('tb-intro','1');
+if(OG)document.documentElement.classList.add('og');
+
+/* ===== data ===== */
+const CUTS={
+ skin:{label:'Skin fade',svc:'fade'},
+ taper:{label:'Low taper',svc:'taper'},
+ buzz:{label:'Buzz cut',svc:'buzz'},
+ waves:{label:'360 waves',svc:'waves'},
+ twists:{label:'Twists on top',svc:'twists'},
+ shave:{label:'Head shave',svc:'shave'}
+};
+const BEARDS={clean:{label:'Clean shave'},stubble:{label:'Stubble'},boxed:{label:'Boxed beard'},full:{label:'Full beard'},goatee:{label:'Goatee'}};
+const SERVICES=[
+ ['Cuts',[['haircut','Haircut'],['fade','Skin fade'],['taper','Taper'],['buzz','Buzz cut'],['waves','360 waves'],['twists','Twists on top'],['shave','Head shave']]],
+ ['Beard',[['beard','Beard trim'],['shape','Beard shape-up'],['stubble','Stubble tidy']]],
+ ['Kids & extras',[['kids',"Kids' cut"],['lineup','Line-up'],['part','Hard part']]]
+];
+const SVC=Object.fromEntries(SERVICES.flatMap(g=>g[1]));
+const BARBERS=[['any','Any available barber','Fastest slot'],['b1','Barber 1','Placeholder'],['b2','Barber 2','Placeholder'],['b3','Barber 3','Placeholder']];
+
+const style={cut:'skin',beard:'boxed',part:false,lineup:true,kid:false};
+const lookText=()=>{const a=[CUTS[style.cut].label,BEARDS[style.beard].label];if(style.part)a.push('hard part');if(!style.lineup)a.push('soft hairline');if(style.kid)a.push('kid size');return a.join(' · ')};
+const emit=()=>{document.dispatchEvent(new CustomEvent('style',{detail:{...style}}))};
+
+/* ===== toast / lock / smooth scroll ===== */
+const toast=t=>{const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('on'),2200)};
+let lenis=null;
+if(window.Lenis&&!RM){lenis=new Lenis({lerp:.1});const r=t=>{lenis.raf(t);requestAnimationFrame(r)};requestAnimationFrame(r)}
+const lock=on=>{document.body.classList.toggle('locked',on);lenis&&(on?lenis.stop():lenis.start())};
+$$('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const t=$(a.getAttribute('href'));if(!t)return;e.preventDefault();lenis?lenis.scrollTo(t,{offset:-80}):t.scrollIntoView({behavior:RM?'auto':'smooth'})}));
+const copy=async(t,msg)=>{try{await navigator.clipboard.writeText(t)}catch(e){const x=document.createElement('textarea');x.value=t;document.body.appendChild(x);x.select();document.execCommand('copy');x.remove()}toast(msg)};
+
+/* nav stuck */
+addEventListener('scroll',()=>$('#nav').classList.toggle('stuck',scrollY>30),{passive:true});
+
+/* ===== Style Lab controls ===== */
+function buildChips(){
+ const c=$('[data-group=cut]');c.innerHTML=Object.entries(CUTS).map(([k,v])=>`<button class="chip" data-cut="${k}" aria-pressed="${style.cut===k}">${v.label}</button>`).join('');
+ const b=$('[data-group=beard]');b.innerHTML=Object.entries(BEARDS).map(([k,v])=>`<button class="chip" data-beard="${k}" aria-pressed="${style.beard===k}">${v.label}</button>`).join('');
+}
+buildChips();
+function syncUI(){
+ $$('[data-cut]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.cut===style.cut));
+ $$('[data-beard]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.beard===style.beard));
+ $$('[data-tog]').forEach(b=>b.setAttribute('aria-pressed',!!style[b.dataset.tog]));
+ $('#look-sum').textContent=lookText();
+ const bw=$('#bigword'),t=CUTS[style.cut].label;
+ if(bw.textContent!==t){bw.classList.add('swap');setTimeout(()=>{bw.textContent=t;bw.classList.remove('swap')},RM?0:250)}
+}
+document.addEventListener('click',e=>{
+ const c=e.target.closest('[data-cut]'),b=e.target.closest('[data-beard]'),t=e.target.closest('[data-tog]');
+ if(c){style.cut=c.dataset.cut}else if(b){style.beard=b.dataset.beard}else if(t){style[t.dataset.tog]=!style[t.dataset.tog]}else return;
+ syncUI();emit();
+});
+$$('.hs').forEach(h=>h.addEventListener('click',()=>{
+ const z=h.dataset.zone,map={top:'#ctl-cut',sides:'#ctl-cut',part:'#ctl-extra',beard:'#ctl-beard'};
+ $$('.hs').forEach(x=>x.classList.toggle('on',x===h));
+ if(z==='part'){style.part=!style.part;syncUI();emit()}
+ const el=$(map[z]);el.classList.remove('flash');void el.offsetWidth;el.classList.add('flash');
+ if(innerWidth<980)el.scrollIntoView({behavior:RM?'auto':'smooth',block:'center'});
+}));
+$('#kid-try').addEventListener('click',()=>{style.kid=true;syncUI();emit();lenis?lenis.scrollTo('#top'):scrollTo({top:0,behavior:'smooth'})});
+
+/* ===== statement fill ===== */
+(()=>{const p=$('#fill');const words=p.textContent.split(' ');p.innerHTML=words.map(w=>`<span${/confirmation|reminder/i.test(w)?' class="r"':''}>${w}</span>`).join(' ');
+ const sp=$$('span',p);
+ const upd=()=>{const r=p.getBoundingClientRect();const pr=RM?1:Math.min(1,Math.max(0,(innerHeight*.85-r.top)/(r.height+innerHeight*.35)));const n=Math.round(pr*sp.length);sp.forEach((s,i)=>s.classList.toggle('on',i<n))};
+ addEventListener('scroll',upd,{passive:true});upd();})();
+
+/* ===== menu board + footer ===== */
+$('#board').innerHTML=SERVICES.map(([g,items])=>`<div><h4>${g}</h4>${items.map(([id,n])=>`<button class="row" data-book="svc:${id}"><span class="n">${n}</span><span class="dots"></span><span class="p">R ___</span><span class="bk">Book</span></button>`).join('')}</div>`).join('');
+$('#fgrid').insertAdjacentHTML('beforeend',SERVICES.map(([g,items])=>`<div><h5>${g}</h5><ul>${items.map(([id,n])=>`<li><button data-book="svc:${id}">${n}</button></li>`).join('')}</ul></div>`).join(''));
+
+/* ===== overlays ===== */
+const openOv=id=>{$(id).classList.add('open');lock(true)};
+const closeOv=el=>{el.classList.remove('open');if(!$$('.ov.open').length)lock(false)};
+$$('.ov').forEach(o=>{o.addEventListener('click',e=>{if(e.target===o||e.target.closest('[data-close]'))closeOv(o)})});
+addEventListener('keydown',e=>{if(e.key==='Escape'){$$('.ov.open').forEach(closeOv);closeDial()}});
+
+/* phone sheet */
+const genericMsg=()=>`Hi ${SHOP}, I'd like to book a cut. When do you have a gap?`;
+document.addEventListener('click',e=>{if(e.target.closest('[data-phone]')){closeDial();$('#ph-wa').href=waLink(genericMsg());openOv('#ph')}});
+$('#copy-num').addEventListener('click',()=>copy('011 568 6783','Number copied'));
+/* dial */
+const dial=$('#dial');const closeDial=()=>{dial.classList.remove('open');$('#dial-btn').setAttribute('aria-expanded','false')};
+$('#dial-wa').href=waLink(genericMsg());
+$('#dial-btn').addEventListener('click',e=>{e.stopPropagation();const o=dial.classList.toggle('open');$('#dial-btn').setAttribute('aria-expanded',o)});
+document.addEventListener('click',e=>{if(!e.target.closest('#dial'))closeDial()});
+
+/* ===== booking wizard ===== */
+const bk={step:1,svcs:new Set(),other:'',useLook:false,barber:null,day:null,time:null};
+const jhbNow=()=>{const s=new Date().toLocaleString('en-US',{timeZone:'Africa/Johannesburg'});return new Date(s)};
+const SLOTS=[];for(let m=8*60+30;m<=17*60;m+=30)SLOTS.push(String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0'));
+function renderSvc(){
+ const all=[...SERVICES.flatMap(g=>g[1]),['notsure','Not sure yet'],['other','Other']];
+ $('#svc-opts').innerHTML=all.map(([id,n])=>`<button class="opt" data-svc="${id}" aria-pressed="${bk.svcs.has(id)}"><span class="bx"></span>${n}</button>`).join('');
+ $('#svc-other').classList.toggle('on',bk.svcs.has('other'));
+ $('#svc-count').textContent=bk.svcs.size+' selected';
+ $('#carry').style.display=bk.useLook?'flex':'none';$('#carry-txt').textContent=lookText();
+}
+$('#svc-opts').addEventListener('click',e=>{const b=e.target.closest('[data-svc]');if(!b)return;const id=b.dataset.svc;
+ if(bk.svcs.has(id))bk.svcs.delete(id);else{if(id==='notsure')bk.svcs.clear();else bk.svcs.delete('notsure');bk.svcs.add(id)}
+ renderSvc();if(id==='other'&&bk.svcs.has('other'))setTimeout(()=>$('#svc-other-in').focus(),50)});
+$('#svc-other-in').addEventListener('input',e=>bk.other=e.target.value);
+$('#carry-x').addEventListener('click',()=>{bk.useLook=false;renderSvc()});
+function renderBarbers(){$('#barber-opts').innerHTML=BARBERS.map(([id,n,s])=>`<button class="opt rad" data-barber="${id}" aria-pressed="${bk.barber===id}"><span class="bx"></span><span>${n}<small>${s}</small></span></button>`).join('')}
+$('#barber-opts').addEventListener('click',e=>{const b=e.target.closest('[data-barber]');if(!b)return;bk.barber=b.dataset.barber;renderBarbers()});
+function renderDays(){
+ const now=jhbNow();const out=[];
+ for(let i=0;i<10;i++){const d=new Date(now.getFullYear(),now.getMonth(),now.getDate()+i);out.push(d)}
+ $('#days').innerHTML=out.map((d,i)=>{const k=d.toDateString();return `<button class="day" data-day="${k}" aria-pressed="${bk.day===k}"><small>${i===0?'Today':i===1?'Tmrw':d.toLocaleDateString('en-ZA',{weekday:'short'})}</small><b>${d.getDate()}</b><small>${d.toLocaleDateString('en-ZA',{month:'short'})}</small></button>`}).join('');
+ renderTimes();
+}
+function renderTimes(){
+ const now=jhbNow();const today=bk.day===now.toDateString();const nm=now.getHours()*60+now.getMinutes();
+ $('#times').innerHTML=bk.day?SLOTS.map(t=>{const [h,m]=t.split(':').map(Number);const past=today&&h*60+m<=nm+20;if(past&&bk.time===t)bk.time=null;return `<button class="time" data-time="${t}" aria-pressed="${bk.time===t}" ${past?'disabled':''}>${t}</button>`}).join(''):'<p class="sub" style="grid-column:1/-1">Pick a day to see times.</p>';
+}
+$('#days').addEventListener('click',e=>{const b=e.target.closest('[data-day]');if(!b)return;bk.day=b.dataset.day;$$('.day').forEach(x=>x.setAttribute('aria-pressed',x===b));renderTimes()});
+$('#times').addEventListener('click',e=>{const b=e.target.closest('[data-time]');if(!b||b.disabled)return;bk.time=b.dataset.time;$$('.time').forEach(x=>x.setAttribute('aria-pressed',x===b))});
+const fmtDay=k=>{const d=new Date(k);const now=jhbNow();const diff=Math.round((d-new Date(now.toDateString()))/864e5);return (diff===0?'Today, ':diff===1?'Tomorrow, ':'')+d.toLocaleDateString('en-ZA',{weekday:'short',day:'numeric',month:'short'})};
+const svcText=()=>[...bk.svcs].map(id=>id==='other'?(bk.other||'Other'):id==='notsure'?'Not sure yet':SVC[id]).join(', ');
+const barberText=()=>bk.barber==='any'?'Any available barber':(BARBERS.find(b=>b[0]===bk.barber)||[])[1];
+function buildMsg(){
+ const name=$('#bk-name').value.trim(),note=$('#bk-note').value.trim();
+ let m=`Hi ${SHOP}, I'd like to book a chair.\nService: ${svcText()}`;
+ if(bk.useLook)m+=`\nStyle: ${lookText()}`;
+ m+=`\nBarber: ${barberText()}\nWhen: ${fmtDay(bk.day)} at ${bk.time}`;
+ if(name)m+=`\nName: ${name}`;if(note)m+=`\nNote: ${note}`;
+ return m;
+}
+function refreshPrev(){const m=buildMsg();$('#bk-prev').textContent=m;$('#bk-wa').href=waLink(m)}
+$('#bk-name').addEventListener('input',refreshPrev);$('#bk-note').addEventListener('input',refreshPrev);
+function showStep(n){bk.step=n;$$('#bk .step').forEach(s=>s.classList.toggle('on',+s.dataset.s===n));$('#bk-prog').style.width=n*25+'%';$('#bk-back').style.visibility=n>1?'visible':'hidden';$('#bk-next').style.display=n<4?'':'none';$('#bk-err').textContent='';if(n===4)refreshPrev();$('#bk .modal').scrollTop=0}
+$('#bk-next').addEventListener('click',()=>{
+ const err=$('#bk-err');
+ if(bk.step===1){if(!bk.svcs.size&&!bk.useLook)return err.textContent='Pick at least one service to continue.';if(bk.svcs.has('other')&&!bk.other.trim())return err.textContent='Tell us what the "Other" service is.';if(!bk.svcs.size&&bk.useLook)bk.svcs.add('haircut');}
+ if(bk.step===2&&!bk.barber)return err.textContent='Pick a barber, or choose "Any available barber".';
+ if(bk.step===3&&(!bk.day||!bk.time))return err.textContent=!bk.day?'Pick a day first.':'Pick a time for that day.';
+ showStep(bk.step+1);
+});
+$('#bk-back').addEventListener('click',()=>showStep(Math.max(1,bk.step-1)));
+$('#bk-copy').addEventListener('click',()=>copy(buildMsg(),'Message copied'));
+$('#bk-wa').addEventListener('click',()=>{lastBooking={name:$('#bk-name').value.trim(),svc:svcText(),look:bk.useLook?lookText():'',barber:barberText(),when:fmtDay(bk.day)+' at '+bk.time,time:bk.time,msg:buildMsg(),real:true};$('#auto-src').textContent='Showing your booking. This is what the shop\'s automatic replies would send back.';playThread(curTab);setTimeout(()=>toast('Scroll to "After you book" to see the replies'),600)});
+function openBooking(src){
+ bk.svcs=new Set();bk.other='';$('#svc-other-in').value='';bk.useLook=false;
+ if(src==='lab'){bk.useLook=true;bk.svcs.add(CUTS[style.cut].svc);if(style.beard!=='clean')bk.svcs.add(style.beard==='stubble'?'stubble':style.beard==='boxed'||style.beard==='goatee'?'shape':'beard');if(style.part)bk.svcs.add('part');if(style.kid)bk.svcs.add('kids')}
+ else if(src==='kids')bk.svcs.add('kids');
+ else if(src&&src.startsWith('svc:'))bk.svcs.add(src.slice(4));
+ renderSvc();renderBarbers();renderDays();showStep(1);closeDial();openOv('#bk');
+}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-book]');if(b){e.preventDefault();openBooking(b.dataset.book)}});
+
+/* ===== WhatsApp automation mock ===== */
+let lastBooking=null,curTab='confirm',playId=0;
+const example=()=>{const d=jhbNow();d.setDate(d.getDate()+2);return{name:'',svc:'Skin fade, Beard shape-up',look:'',barber:'Barber 1',when:d.toLocaleDateString('en-ZA',{weekday:'short',day:'numeric',month:'short'})+' at 10:30',time:'10:30',real:false}};
+const hi=b=>b.name?`Hi ${b.name}`:'Hi there';
+function scripts(b){
+ const msg=b.msg||`Hi ${SHOP}, I'd like to book a chair.\nService: ${b.svc}\nBarber: ${b.barber}\nWhen: ${b.when}`;
+ return{
+  confirm:[['out',msg,'10:02'],['typing'],['in',`${hi(b)}, you're booked ✂️\n${b.svc}${b.look?'\nStyle: '+b.look:''}\nWith: ${b.barber}\nWhen: ${b.when}\n\n${SHOP}, Polofields Dr, Waterval City.\nReply 1 to confirm or 2 to change the time.`,'10:02',1],['out','1','10:03'],['typing'],['in','Confirmed. See you then! 💈','10:03',1]],
+  remind:[['sys','Evening before · 18:00'],['in',`${hi(b)}, a quick reminder about your ${b.svc.split(',')[0].toLowerCase()} tomorrow at ${b.time} with ${b.barber}.\nReply 2 if you need to move it.`,'18:00',1],['sys','1 hour before'],['in',`Your chair is ready in an hour ✂️\nDirections: [Google Maps link]`,(()=>{const [h,m]=b.time.split(':').map(Number);return String(h-1).padStart(2,'0')+':'+String(m).padStart(2,'0')})(),1],['out','On my way 👍','']],
+  busy:[['sys','Saturday · busy hour'],['out','Hi, do you have a gap today for a fade?','11:14'],['typing'],['in',`Hi! Thanks for messaging ${SHOP} 💈 Our barbers are with clients right now, so here's the quickest way in:\n\n1. Book an open slot online: [booking link]\n2. Or reply with a time that suits you and a barber will confirm as soon as they're free.`,'11:14',1],['out','Around 3 works','11:15'],['typing'],['in','Noted: today around 15:00 for a fade. A barber will confirm shortly ✂️','11:15',1]]
+ };
+}
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+async function playThread(tab){
+ const id=++playId;const th=$('#thread');th.innerHTML='';
+ const list=scripts(lastBooking||example())[tab];
+ for(const it of list){
+  if(id!==playId)return;
+  if(it[0]==='typing'){if(RM)continue;const t=document.createElement('div');t.className='typing';t.innerHTML='<i></i><i></i><i></i>';th.appendChild(t);th.scrollTop=th.scrollHeight;await wait(900);t.remove();continue}
+  const el=document.createElement('div');
+  if(it[0]==='sys'){el.className='sys';el.textContent=it[1]}
+  else{el.className='msg '+it[0];el.innerHTML=(it[3]?'<span class="auto">Automatic reply</span>':'');el.appendChild(document.createTextNode(it[1]));const tm=document.createElement('time');tm.textContent=it[2];el.appendChild(tm)}
+  if(id!==playId)return;th.appendChild(el);th.scrollTop=th.scrollHeight;
+  if(!RM)await wait(it[0]==='out'?700:500);
+ }
+}
+$$('.tab').forEach(t=>t.addEventListener('click',()=>{curTab=t.dataset.tab;$$('.tab').forEach(x=>x.setAttribute('aria-selected',x===t));playThread(curTab)}));
+new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){playThread(curTab);o.disconnect()}},{threshold:.3}).observe($('.phone'));
+
+/* ===== lookbook (filled by 3D module, placeholders otherwise) ===== */
+const LOOKS=[
+ {cut:'skin',beard:'boxed',part:false,lineup:true,kid:false,rot:.55},
+ {cut:'twists',beard:'clean',part:false,lineup:true,kid:false,rot:-.6},
+ {cut:'waves',beard:'full',part:false,lineup:true,kid:false,rot:.35},
+ {cut:'taper',beard:'stubble',part:true,lineup:true,kid:true,rot:-.9}
+];
+const lookName=l=>[CUTS[l.cut].label,BEARDS[l.beard].label].concat(l.part?['hard part']:[]).concat(l.kid?['kid size']:[]).join(' · ');
+function renderLooks(imgs){
+ const ph=`<div class="lk ph"><div><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="m21 17-5-5-8 7"/></svg>Your shop photos here<br><span class="ph-tag" style="margin-top:6px">Placeholder</span></div></div>`;
+ $('#look').innerHTML=(imgs?imgs.map((src,i)=>`<button class="lk" data-lb="${i}"><img src="${src}" alt="3D render: ${lookName(LOOKS[i])}"><span class="cap glass">${lookName(LOOKS[i])}<small>3D render, not a client photo</small></span></button>`).join(''):'')+ph+ph+(imgs?'':ph+ph);
+ window._lbItems=imgs?imgs.map((src,i)=>({src,cap:lookName(LOOKS[i])})):[];
+}
+renderLooks(null);
+window.Site={style,LOOKS,renderLooks,syncUI,RM,OG};
+
+/* ===== lightbox ===== */
+(()=>{
+ const lb=$('#lb'),img=$('#lb-img'),st=$('#lb-stage');let i=0,s=1,x=0,y=0;const pts=new Map();let start=null,pinch=null,lastTap=0;
+ const apply=()=>{img.style.transform=`translate(${x}px,${y}px) scale(${s})`;$('#lb-pct').textContent=Math.round(s*100)+'%'};
+ const zoom=(ns)=>{s=Math.min(5,Math.max(1,ns));if(s===1){x=0;y=0}apply()};
+ const show=n=>{const it=window._lbItems;i=(n+it.length)%it.length;img.src=it[i].src;$('#lb-cap').innerHTML=`${it[i].cap}<small>3D render · ${i+1} of ${it.length}</small>`;s=1;x=0;y=0;apply()};
+ const open=n=>{lb.classList.add('open');lock(true);show(n)};const close=()=>{lb.classList.remove('open');lock(false)};
+ document.addEventListener('click',e=>{const b=e.target.closest('[data-lb]');if(b)open(+b.dataset.lb)});
+ $('#lb-x').onclick=close;$('#lb-p').onclick=()=>show(i-1);$('#lb-n').onclick=()=>show(i+1);
+ $('#lb-pl').onclick=()=>zoom(s*1.3);$('#lb-m').onclick=()=>zoom(s/1.3);
+ st.addEventListener('wheel',e=>{e.preventDefault();zoom(s*(e.deltaY<0?1.15:1/1.15))},{passive:false});
+ st.addEventListener('dblclick',()=>zoom(s>1?1:2.5));
+ st.addEventListener('pointerdown',e=>{st.setPointerCapture(e.pointerId);pts.set(e.pointerId,{x:e.clientX,y:e.clientY});lb.classList.add('dragging');
+  if(pts.size===2){const [a,b]=[...pts.values()];pinch={d:Math.hypot(a.x-b.x,a.y-b.y),s}}else{start={x:e.clientX,y:e.clientY,ox:x,oy:y};
+   const now=Date.now();if(e.pointerType==='touch'&&now-lastTap<300)zoom(s>1?1:2.5);lastTap=now}});
+ st.addEventListener('pointermove',e=>{if(!pts.has(e.pointerId))return;pts.set(e.pointerId,{x:e.clientX,y:e.clientY});
+  if(pts.size===2&&pinch){const [a,b]=[...pts.values()];zoom(pinch.s*Math.hypot(a.x-b.x,a.y-b.y)/pinch.d)}
+  else if(start&&s>1){x=start.ox+e.clientX-start.x;y=start.oy+e.clientY-start.y;apply()}});
+ const up=e=>{pts.delete(e.pointerId);lb.classList.remove('dragging');if(start&&s===1&&!pinch){const dx=e.clientX-start.x;if(Math.abs(dx)>60)show(i+(dx<0?1:-1))}if(!pts.size){start=null;pinch=null}};
+ st.addEventListener('pointerup',up);st.addEventListener('pointercancel',up);
+ addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key==='Escape')close();if(e.key==='ArrowRight')show(i+1);if(e.key==='ArrowLeft')show(i-1);if(e.key==='+'||e.key==='=')zoom(s*1.3);if(e.key==='-')zoom(s/1.3);if(e.key==='0')zoom(1)});
+})();
+syncUI();
+</script>
+
+<script type="module">
+/* ===== 3D Style Lab (Three.js) ===== */
+const S=window.Site;const stage=document.getElementById('stage');const canvas=document.getElementById('lab');
+let THREE;
+try{THREE=await import('https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js')}catch(e){console.warn('3D unavailable',e)}
+let renderer=null;
+if(THREE){try{renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true,powerPreference:'high-performance'})}catch(e){renderer=null}}
+if(renderer){
+const DPR=Math.min(devicePixelRatio||1,1.75);renderer.setPixelRatio(DPR);
+renderer.outputColorSpace=THREE.SRGBColorSpace;
+const scene=new THREE.Scene();
+const cam=new THREE.PerspectiveCamera(28,1,.1,50);cam.position.set(0,.1,7.9);cam.lookAt(0,-.42,0);
+scene.add(new THREE.HemisphereLight(0xfff6ea,0x6b5d50,1.15));
+const key=new THREE.DirectionalLight(0xffffff,2.1);key.position.set(3,4,5);scene.add(key);
+const rim=new THREE.DirectionalLight(0xb9c8ff,1.4);rim.position.set(-4,2,-4);scene.add(rim);
+const fill=new THREE.DirectionalLight(0xffd9c8,.5);fill.position.set(-3,-1,4);scene.add(fill);
+
+const sm=(a,b,x)=>{let t=Math.min(1,Math.max(0,(x-a)/(b-a)));return t*t*(3-2*t)};
+function shape(x,y,z){
+ const jaw=y<0?1-.26*sm(-.1,-1,y):1;
+ let px=x*.84*jaw,py=y*(y>0?.98:1.06),pz=z*.97;
+ if(z>0&&y<-.25)pz+=.08*sm(-.25,-.8,y)*z;
+ if(z<0&&y>-.35)pz*=1.07;
+ if(y>.2&&z>0)pz-=.03*sm(.2,.9,y)*z;
+ return [px,py,pz];
+}
+function headGeo(scale,seg=96){
+ const g=new THREE.SphereGeometry(1,seg,Math.round(seg*.75));const p=g.attributes.position;const dir=new Float32Array(p.count*3);
+ for(let i=0;i<p.count;i++){const v=new THREE.Vector3().fromBufferAttribute(p,i).normalize();dir.set([v.x,v.y,v.z],i*3);const s=shape(v.x,v.y,v.z);p.setXYZ(i,s[0]*scale,s[1]*scale,s[2]*scale)}
+ g.setAttribute('aDir',new THREE.BufferAttribute(dir,3));g.computeVertexNormals();return g;
+}
+const bust=new THREE.Group();scene.add(bust);
+const clay=new THREE.MeshStandardMaterial({color:0xc9b39c,roughness:.78,metalness:0});
+const head=new THREE.Mesh(headGeo(1),clay);bust.add(head);
+// nose, ears, brow, lips
+const nose=new THREE.Mesh(new THREE.SphereGeometry(.13,24,16),clay);nose.scale.set(.9,1.45,1.15);nose.position.set(0,-.24,.97);bust.add(nose);
+const earG=new THREE.SphereGeometry(.17,20,14);
+[-1,1].forEach(s=>{const e=new THREE.Mesh(earG,clay);e.scale.set(.45,1.15,.8);e.position.set(.83*s,.0,-.05);e.rotation.y=.3*s;bust.add(e)});
+const lip=new THREE.Mesh(new THREE.SphereGeometry(.13,20,12),new THREE.MeshStandardMaterial({color:0xb08f7c,roughness:.7}));lip.scale.set(1.25,.32,.5);lip.position.set(0,-.55,.85);bust.add(lip);
+[-1,1].forEach(s=>{const b=new THREE.Mesh(new THREE.SphereGeometry(.12,16,10),clay);b.scale.set(1.3,.35,.5);b.position.set(.28*s,.13,.89);bust.add(b);
+ const eye=new THREE.Mesh(new THREE.SphereGeometry(.06,16,10),new THREE.MeshStandardMaterial({color:0x8d7664,roughness:.5}));eye.scale.set(1.5,.5,.6);eye.position.set(.28*s,.01,.9);bust.add(eye)});
+const neck=new THREE.Mesh(new THREE.CylinderGeometry(.37,.44,1,32,1,true),clay);neck.position.set(0,-1.1,-.05);bust.add(neck);
+const capeMat=new THREE.MeshStandardMaterial({color:0x17171a,roughness:.55,metalness:.05,side:THREE.DoubleSide});
+const cape=new THREE.Mesh(new THREE.CylinderGeometry(.5,2.1,1.7,48,1,true),capeMat);cape.position.set(0,-2.25,-.05);bust.add(cape);
+const collar=new THREE.Mesh(new THREE.TorusGeometry(.47,.06,12,48),new THREE.MeshStandardMaterial({color:0xf4f1ea,roughness:.6}));collar.rotation.x=Math.PI/2;collar.position.set(0,-1.42,-.05);bust.add(collar);
+const ringR=new THREE.Mesh(new THREE.TorusGeometry(.6,.025,8,48),new THREE.MeshStandardMaterial({color:0xc8202f,roughness:.4}));ringR.rotation.x=Math.PI/2;ringR.position.set(0,-1.62,-.05);bust.add(ringR);
+const ringB=new THREE.Mesh(new THREE.TorusGeometry(.75,.025,8,48),new THREE.MeshStandardMaterial({color:0x1f43c6,roughness:.4}));ringB.rotation.x=Math.PI/2;ringB.position.set(0,-1.79,-.05);bust.add(ringB);
+// floor shadow
+const shCan=document.createElement('canvas');shCan.width=shCan.height=128;const sc=shCan.getContext('2d');const gr=sc.createRadialGradient(64,64,0,64,64,64);gr.addColorStop(0,'rgba(40,30,20,.35)');gr.addColorStop(1,'rgba(40,30,20,0)');sc.fillStyle=gr;sc.fillRect(0,0,128,128);
+const shadow=new THREE.Mesh(new THREE.PlaneGeometry(5,1.6),new THREE.MeshBasicMaterial({map:new THREE.CanvasTexture(shCan),transparent:true,depthWrite:false}));shadow.rotation.x=-Math.PI/2;shadow.position.set(0,-3.1,0);scene.add(shadow);
+
+/* hair + beard shells with procedural grain shader */
+const U={uTop:{value:.05},uThick:{value:.018},uTwist:{value:0},uDensity:{value:1},uFadeMin:{value:0},uFadeLo:{value:-.05},uFadeHi:{value:.38},uEdge:{value:.02},uWaves:{value:0},uPart:{value:0}};
+const B={uBTop:{value:-.34},uBDens:{value:1},uBLen:{value:.02},uGoat:{value:0},uBThick:{value:.014}};
+const GLSL_HASH=`float h3(vec3 p){return fract(sin(dot(p,vec3(127.1,311.7,74.7)))*43758.5453);}`;
+function hairMat(){
+ const m=new THREE.MeshStandardMaterial({color:0x1a1613,roughness:.62,metalness:0});
+ m.onBeforeCompile=sh=>{Object.assign(sh.uniforms,U);
+  sh.vertexShader=sh.vertexShader.replace('#include <common>',`#include <common>
+attribute vec3 aDir;varying vec3 vDir;uniform float uTop,uThick,uTwist;`).replace('#include <begin_vertex>',`#include <begin_vertex>
+vDir=aDir;float topM=smoothstep(.2,.95,aDir.y);
+vec3 dn=normalize(aDir*vec3(1.19,1.,1.03));float tw=uTwist*(.5+.5*sin(aDir.x*26.)*sin(aDir.z*26.+aDir.y*8.));
+transformed+=dn*(uThick+uTop*topM*(1.+.25*smoothstep(.3,-.6,aDir.z))+tw*.14*topM);`);
+  sh.fragmentShader=sh.fragmentShader.replace('#include <common>',`#include <common>
+varying vec3 vDir;uniform float uDensity,uFadeMin,uFadeLo,uFadeHi,uEdge,uWaves,uPart,uTwist;${GLSL_HASH}
+float yb(float t){if(t<.2)return mix(.47,.33,t/.2);if(t<.4)return mix(.33,-.2,(t-.2)/.2);if(t<.52)return mix(-.2,.0,(t-.4)/.12);if(t<.72)return mix(.0,-.36,(t-.52)/.2);return mix(-.36,-.5,(t-.72)/.28);}`).replace('#include <color_fragment>',`#include <color_fragment>
+float t=abs(atan(vDir.x,vDir.z))/3.14159;
+float b=yb(t);
+float inside=smoothstep(b-uEdge,b+uEdge,vDir.y);
+float side=smoothstep(.12,.32,t)*(1.-smoothstep(.45,.65,vDir.y));
+float fd=mix(uFadeMin,1.,smoothstep(uFadeLo,uFadeHi,vDir.y));
+float dens=inside*mix(1.,fd,side)*uDensity;
+if(uPart>.5&&abs(vDir.x+.4)<.016&&vDir.y>.38&&vDir.z>-.45)dens=0.;
+float n=h3(floor(vDir*520.));
+if(dens<.003||n>dens)discard;
+float sh=.82+.18*h3(floor(vDir*260.)+3.);
+if(uWaves>.01){vec3 c=normalize(vec3(0.,.93,-.36));float r=acos(clamp(dot(vDir,c),-1.,1.));sh*=mix(1.,.45+.55*(.5+.5*sin(r*78.+atan(vDir.x,vDir.z)*1.5)),uWaves*smoothstep(.0,.25,vDir.y));}
+if(uTwist>.01){sh*=mix(1.,.45+.55*(.5+.5*sin(vDir.x*26.)*sin(vDir.z*26.+vDir.y*8.)),uTwist);}
+diffuseColor.rgb*=sh;`);
+ };return m;
+}
+function beardMat(){
+ const m=new THREE.MeshStandardMaterial({color:0x1d1814,roughness:.7});
+ m.onBeforeCompile=sh=>{Object.assign(sh.uniforms,B);
+  sh.vertexShader=sh.vertexShader.replace('#include <common>',`#include <common>
+attribute vec3 aDir;varying vec3 vDir;uniform float uBLen,uBThick;`).replace('#include <begin_vertex>',`#include <begin_vertex>
+vDir=aDir;transformed+=normalize(aDir*vec3(1.19,.94,1.03))*(uBThick+uBLen*smoothstep(-.55,-.95,aDir.y)*smoothstep(-.1,.7,aDir.z));`);
+  sh.fragmentShader=sh.fragmentShader.replace('#include <common>',`#include <common>
+varying vec3 vDir;uniform float uBTop,uBDens,uGoat;${GLSL_HASH}`).replace('#include <color_fragment>',`#include <color_fragment>
+float t=abs(atan(vDir.x,vDir.z))/3.14159;
+float top=uBTop+.3*smoothstep(.1,.42,t);
+float m=(1.-smoothstep(top-.015,top+.015,vDir.y))*(1.-smoothstep(.42,.47,t));
+if(vDir.z>.7&&abs(vDir.x)<.19&&vDir.y<-.47&&vDir.y>-.57)m=0.;
+if(vDir.z>.8&&abs(vDir.x)<.12&&vDir.y>-.36)m=0.;
+m*=mix(1.,1.-smoothstep(.22,.27,abs(vDir.x)),uGoat);
+if(uGoat>.5&&vDir.y>-.47&&abs(vDir.x)>.17)m=0.;
+float dens=m*uBDens;
+float n=h3(floor(vDir*560.));
+if(dens<.003||n>dens)discard;
+diffuseColor.rgb*=.85+.15*h3(floor(vDir*280.)+7.);`);
+ };return m;
+}
+const isPhone=Math.min(innerWidth,innerHeight)<700;
+const hair=new THREE.Mesh(headGeo(1.0,isPhone?120:160),hairMat());bust.add(hair);
+const beard=new THREE.Mesh(headGeo(1.0,isPhone?110:140),beardMat());bust.add(beard);
+
+const CUTP={
+ skin:{uTop:.07,uThick:.02,uTwist:0,uDensity:1,uFadeMin:0,uFadeLo:-.02,uFadeHi:.36,uWaves:0},
+ taper:{uTop:.05,uThick:.018,uTwist:0,uDensity:1,uFadeMin:.25,uFadeLo:-.42,uFadeHi:-.12,uWaves:0},
+ buzz:{uTop:0,uThick:.008,uTwist:0,uDensity:.62,uFadeMin:1,uFadeLo:-1,uFadeHi:-.9,uWaves:0},
+ waves:{uTop:.012,uThick:.012,uTwist:0,uDensity:1,uFadeMin:.3,uFadeLo:-.4,uFadeHi:-.05,uWaves:1},
+ twists:{uTop:.24,uThick:.02,uTwist:1,uDensity:1,uFadeMin:0,uFadeLo:.0,uFadeHi:.42,uWaves:0},
+ shave:{uTop:0,uThick:.004,uTwist:0,uDensity:0,uFadeMin:1,uFadeLo:-1,uFadeHi:-.9,uWaves:0}
+};
+const BEARDP={clean:{uBDens:0,uBTop:-.33,uBLen:0,uGoat:0,uBThick:.006},stubble:{uBDens:.4,uBTop:-.3,uBLen:0,uGoat:0,uBThick:.006},boxed:{uBDens:1,uBTop:-.34,uBLen:.03,uGoat:0,uBThick:.016},full:{uBDens:1,uBTop:-.3,uBLen:.17,uGoat:0,uBThick:.024},goatee:{uBDens:1,uBTop:-.36,uBLen:.05,uGoat:1,uBThick:.016}};
+let tgt={};
+function setTargets(st){tgt={...CUTP[st.cut],...BEARDP[st.beard],uPart:st.part?1:0,uEdge:st.lineup?.012:.07,kid:st.kid?1:0}}
+function snapAll(){for(const k in tgt){if(U[k])U[k].value=tgt[k];if(B[k])B[k].value=tgt[k]}kidV=tgt.kid}
+let kidV=0;
+setTargets(S.style);snapAll();
+document.addEventListener('style',e=>{setTargets(e.detail);if(S.RM)snapAll();wake()});
+
+/* interaction */
+let rot=.5,vel=0,rotX=0,dragging=false,lastX=0,lastY=0,lastT=0,idleT=performance.now(),viewTarget=null;
+canvas.addEventListener('pointerdown',e=>{dragging=true;lastX=e.clientX;lastY=e.clientY;vel=0;viewTarget=null;canvas.setPointerCapture(e.pointerId);document.getElementById('hint').classList.add('gone');wake()});
+canvas.addEventListener('pointermove',e=>{if(!dragging)return;const dx=e.clientX-lastX;vel=dx*.011;rot+=vel;if(e.pointerType==='mouse'){rotX=Math.max(-.35,Math.min(.35,rotX+(e.clientY-lastY)*.006))}lastX=e.clientX;lastY=e.clientY;idleT=performance.now()});
+const end=()=>{dragging=false;idleT=performance.now()};canvas.addEventListener('pointerup',end);canvas.addEventListener('pointercancel',end);
+canvas.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){rot-=.3;wake()}if(e.key==='ArrowRight'){rot+=.3;wake()}});
+const VIEWS={front:0,side:Math.PI/2,back:Math.PI};
+document.querySelectorAll('[data-view]').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('[data-view]').forEach(x=>x.classList.toggle('on',x===b));const v=VIEWS[b.dataset.view];const tw=Math.PI*2;viewTarget=rot+(((v-rot)%tw+tw*1.5)%tw-tw/2);vel=0;idleT=performance.now();wake()}));
+
+/* hotspots */
+const HS={top:new THREE.Vector3(0,1.12,.15),sides:new THREE.Vector3(.84,.42,-.2),part:new THREE.Vector3(-.42,.9,.25),beard:new THREE.Vector3(.32,-.7,.7)};
+const hsEls=[...document.querySelectorAll('.hs')];const tmp=new THREE.Vector3(),nrm=new THREE.Vector3(),camDir=new THREE.Vector3();
+
+let W=0,H=0,visible=true,running=false,last=performance.now();
+function resize(){const r=stage.getBoundingClientRect();W=r.width;H=r.height;renderer.setSize(W,H,false);cam.aspect=W/H;
+ const small=W<600;cam.position.set(0,.1,small?7.4:7.9);cam.lookAt(0,small?-.3:-.42,0);cam.updateProjectionMatrix();wake()}
+new ResizeObserver(resize).observe(stage);resize();
+
+new IntersectionObserver(es=>{visible=es[0].isIntersecting;if(visible)wake()},{threshold:0}).observe(stage);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)wake()});
+function wake(){if(!running&&visible&&!document.hidden){running=true;last=performance.now();requestAnimationFrame(loop)}}
+let first=true;
+function loop(now){
+ const dt=Math.min(.05,(now-last)/1000);last=now;
+ let moving=false;
+ // uniforms ease
+ const k=1-Math.pow(.0015,dt);
+ for(const key in tgt){const o=U[key]||B[key];if(o){const d=tgt[key]-o.value;if(Math.abs(d)>.0005){o.value+=d*k;moving=true}else o.value=tgt[key]}}
+ const kd=tgt.kid-kidV;if(Math.abs(kd)>.001){kidV+=kd*k;moving=true}else kidV=tgt.kid;
+ const sc=1-.16*kidV;bust.scale.setScalar(sc);bust.position.y=.25-.25*kidV+(-.15);
+ // rotation
+ if(viewTarget!==null){const d=viewTarget-rot;rot+=d*Math.min(1,dt*6);if(Math.abs(d)<.002){rot=viewTarget;viewTarget=null}moving=true}
+ else if(!dragging){if(Math.abs(vel)>.0005){rot+=vel;vel*=Math.pow(.05,dt);moving=true}
+  else if(!S.RM&&!S.OG&&now-idleT>3500){rot+=dt*.28;moving=true}}
+ else moving=true;
+ if(!dragging&&Math.abs(rotX)>.001){rotX*=Math.pow(.02,dt);moving=true}
+ bust.rotation.set(rotX,rot,0);
+ renderer.render(scene,cam);
+ if(first){first=false;document.documentElement.classList.add('lab-live');stage.classList.add('lab-live');S.lab=true;setTimeout(makeLooks,400)}
+ // hotspots
+ bust.updateMatrixWorld();camDir.copy(cam.position);
+ hsEls.forEach(el=>{const p=HS[el.dataset.zone];tmp.copy(p).applyMatrix4(bust.matrixWorld);nrm.copy(p).normalize().transformDirection(bust.matrixWorld);
+  const facing=nrm.dot(camDir.clone().sub(tmp).normalize());
+  const show=facing>.25&&!(el.dataset.zone==='beard'&&tgt.uBDens===0&&false);
+  tmp.project(cam);el.style.transform=`translate(${(tmp.x*.5+.5)*W}px,${(-tmp.y*.5+.5)*H}px)`;el.classList.toggle('vis',show)});
+ if(moving&&visible&&!document.hidden)requestAnimationFrame(loop);else running=false;
+}
+requestAnimationFrame(loop);running=true;
+
+/* lookbook renders */
+function makeLooks(){
+ try{
+  const saved={...tgt},savedRot=rot,savedX=rotX,savedKid=kidV;
+  const imgs=[];const oldBg=scene.background;scene.background=new THREE.Color(0xe7e0d5);
+  for(const l of S.LOOKS){setTargets(l);snapAll();const sc=1-.16*kidV;bust.scale.setScalar(sc);bust.position.y=.25-.25*kidV-.15;bust.rotation.set(0,l.rot,0);renderer.render(scene,cam);imgs.push(canvas.toDataURL('image/jpeg',.86))}
+  scene.background=oldBg;tgt=saved;snapAll();kidV=savedKid;rot=savedRot;rotX=savedX;bust.rotation.set(rotX,rot,0);renderer.render(scene,cam);
+  S.renderLooks(imgs);
+ }catch(e){console.warn(e)}
+}
+}
+</script>
+</body>
+</html>
