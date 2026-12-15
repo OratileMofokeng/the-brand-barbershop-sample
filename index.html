@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <title>The Brand Barbershop · Waterfall, Midrand</title>
-<meta name="description" content="Precision cuts and sharp beards at The Brand Barbershop, Polofields Dr, Waterval City, Midrand. Design your cut in 3D and book your chair on WhatsApp.">
+<meta name="description" content="Haircuts, fades, hot towel shaves, beard trims, facials and kids' cuts at The Brand Barbershop, Polofields Crossing, Waterfall, Midrand. Design your cut in 3D and request your chair online.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="The Brand Barbershop · Waterfall, Midrand">
-<meta property="og:description" content="Design your cut in 3D, choose your barber and book your chair on WhatsApp.">
+<meta property="og:description" content="Design your cut in 3D, choose your barber and request your chair online. Polofields Crossing, Waterfall.">
 <meta property="og:image" content="https://oratilemofokeng.github.io/the-brand-barbershop-sample/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:url" content="https://oratilemofokeng.github.io/the-brand-barbershop-sample/">
 <meta name="theme-color" content="#0b0b0a">
@@ -205,11 +205,12 @@ h2.h2 em{font-style:italic;color:var(--brass2)}
 .g3{grid-column:6/9;grid-row:span 4}
 .g4{grid-column:9/13;grid-row:span 4}
 .g5{grid-column:1/6;grid-row:span 2}
-.g6{grid-column:1/7;grid-row:span 4}
-.g7{grid-column:7/13;grid-row:span 4}
+.g6{grid-column:1/5;grid-row:span 5}
+.g7{grid-column:5/9;grid-row:span 5}
+.g8{grid-column:9/13;grid-row:span 5}
 @media(max-width:800px){
   .gal{grid-template-columns:repeat(2,1fr);grid-auto-rows:150px;gap:10px}
-  .g1{grid-column:1/3;grid-row:span 3}.g2{grid-column:1/3;grid-row:span 2}.g3,.g4,.g6,.g7{grid-column:auto;grid-row:span 2}.g5{grid-column:1/3;grid-row:span 1}
+  .g1{grid-column:1/3;grid-row:span 3}.g2{grid-column:1/3;grid-row:span 2}.g3,.g4,.g6,.g7{grid-column:auto;grid-row:span 2}.g8{grid-column:1/3;grid-row:span 3}.g5{grid-column:1/3;grid-row:span 1}
 }
 .g5 .note{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:22px;background:var(--coal);border:1px solid var(--line);border-radius:4px;cursor:default}
 .g5 .note p{font-family:var(--serif);font-size:1.25rem;line-height:1.2}
@@ -249,27 +250,36 @@ h2.h2 em{font-style:italic;color:var(--brass2)}
 .tab[aria-selected=true] p{max-height:80px}
 .phone{width:min(370px,100%);margin:0 auto;border-radius:48px;background:#050505;padding:11px;box-shadow:0 0 0 1px #2a2926,0 60px 100px -50px rgba(0,0,0,.9),0 0 90px -20px rgba(196,162,106,.18)}
 .screen{border-radius:38px;overflow:hidden;background:#0b141a;height:620px;display:flex;flex-direction:column}
-.wa-head{background:#1f2c33;color:#e9edef;display:flex;align-items:center;gap:10px;padding:16px 16px 12px}
+.wa-head{background:#1b1a18;color:var(--bone);display:flex;align-items:center;gap:10px;padding:16px 16px 12px;border-bottom:1px solid var(--line)}
 .wa-av{width:38px;height:38px;border-radius:50%;background:#000;color:#fff;display:grid;place-items:center;flex:none;overflow:hidden;padding:0 9px}
 .wa-av .code{height:14px;gap:1.5px;width:100%}
 .wa-head b{font-size:.92rem;font-weight:500;display:block}
-.wa-head small{font-size:.72rem;color:#8696a0}
-.thread{flex:1;overflow-y:auto;padding:14px 12px;display:flex;flex-direction:column;gap:6px;background:#0b141a}
+.wa-head small{font-size:.72rem;color:var(--stone)}
+.thread{flex:1;overflow-y:auto;padding:14px 12px;display:flex;flex-direction:column;gap:8px;background:#0e0d0c}
 .msg{max-width:84%;padding:7px 10px 18px;border-radius:9px;font-size:.84rem;line-height:1.4;position:relative;white-space:pre-line;animation:pop .35s var(--ease) both;color:#e9edef}
-.msg time{position:absolute;right:8px;bottom:3px;font-size:.62rem;color:#8696a0}
-.msg.in{background:#202c33;align-self:flex-start;border-top-left-radius:2px}
-.msg.out{background:#005c4b;align-self:flex-end;border-top-right-radius:2px}
-.msg.out time::after{content:" ✓✓";color:#53bdeb}
+.msg time{position:absolute;right:10px;bottom:4px;font-size:.62rem;color:var(--stone)}
+.msg.in{background:#262421;align-self:flex-start;border-radius:16px 16px 16px 4px;padding:10px 13px 20px}
+.msg.out{background:#5b4a2b;align-self:flex-end;border-radius:16px 16px 4px 16px;padding:10px 13px 20px}
 .msg .auto-l{display:block;font-family:var(--mono);font-size:.54rem;color:var(--brass2);letter-spacing:.12em;text-transform:uppercase;margin-bottom:4px}
-.sys{align-self:center;font-size:.6rem;background:#182229;color:#8696a0;padding:5px 12px;border-radius:8px;animation:pop .35s both;text-transform:uppercase;font-family:var(--mono);letter-spacing:.1em;margin:6px 0}
-.typing{align-self:flex-start;background:#202c33;border-radius:9px;padding:11px 13px;display:flex;gap:4px}
+.sys{align-self:center;text-align:center;font-size:.6rem;background:#1b1a18;color:var(--stone);padding:5px 12px;border-radius:8px;animation:pop .35s both;text-transform:uppercase;font-family:var(--mono);letter-spacing:.1em;margin:6px 0}
+.typing{align-self:flex-start;background:#262421;border-radius:14px;padding:11px 13px;display:flex;gap:4px}
 .typing i{width:6px;height:6px;border-radius:50%;background:#8696a0;animation:tp 1s infinite}
 .typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
 @keyframes tp{30%{transform:translateY(-4px);opacity:.5}}
 @keyframes pop{from{opacity:0;transform:translateY(10px)}}
-.wa-foot{background:#1f2c33;padding:9px 10px;display:flex;gap:8px;align-items:center}
-.wa-foot span{flex:1;background:#2a3942;border-radius:999px;padding:10px 14px;font-size:.8rem;color:#8696a0}
-.wa-foot i{width:40px;height:40px;border-radius:50%;background:#00a884;flex:none}
+.wa-foot{background:#1b1a18;padding:9px 10px;display:flex;gap:8px;align-items:center}
+.wa-foot span{flex:1;background:#262421;border-radius:999px;padding:10px 14px;font-size:.8rem;color:var(--stone)}
+.wa-foot i{width:40px;height:40px;border-radius:50%;background:var(--brass);flex:none}
+.dial{transition:opacity .35s,visibility .35s}.dial.away{opacity:0;visibility:hidden}
+.openline{display:flex;align-items:center;gap:8px;font-size:.9rem}.openline::before{content:"";width:8px;height:8px;border-radius:50%;background:#c2704f}.openline.on::before{background:#5fbf8e}
+.hours tr.now td{color:var(--brass2)}
+.prefs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px}
+.prefs .opt{justify-content:center;padding:12px 8px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}@media(max-width:480px){.two{grid-template-columns:1fr}}
+.demo-note{border:1px dashed rgba(227,201,147,.55);border-radius:12px;padding:12px 14px;font-size:.82rem;color:#d6cfc2;margin-top:12px}
+.demo-note a{color:var(--brass2)}
+.recap{display:grid;grid-template-columns:90px 1fr;gap:8px 12px;font-size:.9rem;padding:16px;border:1px solid var(--line2);border-radius:12px;margin:14px 0}.recap dt{color:var(--stone)}.recap dd{margin:0;overflow-wrap:anywhere}
+.soc a{color:var(--bone);border-bottom:1px solid var(--brass);text-decoration:none;margin-right:14px}
 .phone-note{text-align:center;font-size:.76rem;color:var(--stone);margin-top:16px}
 
 /* KIDS */
@@ -319,7 +329,7 @@ footer li button:hover{color:var(--brass2);padding-left:4px}
 .dial-item{display:flex;align-items:center;gap:12px;padding:8px 16px 8px 8px;border-radius:999px;text-decoration:none;font-weight:500;font-size:.86rem;opacity:0;translate:0 14px;pointer-events:none;transition:opacity .35s var(--ease),translate .35s var(--ease)}
 .dial-item small{display:block;font-weight:300;font-size:.7rem;color:var(--stone)}
 .dial-item .ic{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--bone);color:var(--ink);flex:none}
-.dial-item.wa .ic{background:var(--wa);color:#fff}
+.dial-item.wa .ic{background:var(--brass);color:var(--ink)}
 .dial.open .dial-item{opacity:1;translate:0 0;pointer-events:auto}
 .dial.open .dial-item:nth-child(2){transition-delay:.05s}.dial.open .dial-item:nth-child(1){transition-delay:.1s}
 .dial-btn{display:flex;align-items:center;gap:12px;padding:7px 7px 7px 20px;border-radius:999px;font-weight:500;font-size:.88rem}
@@ -427,12 +437,12 @@ footer li button:hover{color:var(--brass2);padding-left:4px}
   <div class="scroll-cue">Scroll</div>
   <div class="hero-c"><div class="wrap">
     <div>
-      <div class="kicker mono">Barbershop · Waterval City, Midrand</div>
+      <div class="kicker mono">Barbershop · Polofields Crossing, Waterfall</div>
       <h1 class="hl"><span class="ln"><span>Sharp is</span></span><span class="ln"><span>the <em>standard.</em></span></span></h1>
     </div>
     <div class="hero-side">
       <a class="rating" href="https://www.google.com/maps/search/?api=1&query=The+Brand+Barbershop+Waterfall+Polofields+Dr+Midrand" target="_blank" rel="noopener"><span class="big">4.8</span><span><span class="st">★★★★★</span><small>181 Google reviews</small></span></a>
-      <p>Fades, tapers and beard work from skilful barbers in Waterfall. Choose your cut, choose your barber and book your chair in under a minute.</p>
+      <p>Fades, beard trims and hot towel shaves at Polofields Crossing. Choose your cut, choose your barber and request your chair in under a minute. Walk-ins welcome.</p>
       <div class="hero-ctas"><button class="btn btn-brass" data-book>Book a chair <span class="arr">→</span></button><a class="btn btn-ghost" href="#lab">Design your cut</a></div>
     </div>
   </div></div>
@@ -440,7 +450,7 @@ footer li button:hover{color:var(--brass2);padding-left:4px}
 
 <div class="ticker" aria-hidden="true"><div class="tk" id="tk"></div></div>
 
-<section class="statement"><div class="wrap"><div class="sec-label mono"><span>01</span><span>The Brand way</span></div><p id="fill">You know the cut you want. Pick it, pick your barber, and get a confirmation the moment you book, with a reminder before your chair is ready.</p></div></section>
+<section class="statement"><div class="wrap"><div class="sec-label mono"><span>01</span><span>The Brand way</span></div><p id="fill">At Polofields Crossing since 2020. Pick your cut, pick your barber and settle in with a coffee. If you look good, you feel good.</p><div class="said" style="margin-top:34px"><span>Since 2020</span><span>Walk-ins welcome</span><span>Complimentary drinks</span><span>Cards accepted</span></div></div></section>
 
 <section class="lab" id="lab"><div class="wrap lab-grid">
   <div class="stage" id="stage">
@@ -475,16 +485,17 @@ footer li button:hover{color:var(--brass2);padding-left:4px}
 <section id="craft"><div class="wrap">
   <div class="craft-head">
     <div><div class="sec-label mono rv"><span>03</span><span>The shop</span></div><h2 class="h2 rv">Real chairs. Real <em>work.</em></h2></div>
-    <p class="lead rv">A look inside the Waterfall shop: arched wooden mirrors, branded chairs and fades that blend clean. Tap any photo to view it full size.</p>
+    <p class="lead rv">Arched wooden mirrors, branded chairs, a checkered floor and fades that blend clean. Tap any photo to view it full size.</p>
   </div>
   <div class="gal">
     <button class="ph g1 reveal-img" data-lb="0"><img src="photos/fade.jpg" alt="Close-up of a skin fade blending into a short top" loading="lazy"><figcaption><b>The blend</b><span>01</span></figcaption></button>
     <button class="ph g2 reveal-img" data-lb="1"><img src="photos/interior.jpg" alt="The Waterfall shop floor with black barber chairs" loading="lazy" style="object-position:50% 62%"><figcaption><b>The floor</b><span>02</span></figcaption></button>
     <button class="ph g3 reveal-img" data-lb="2"><img src="photos/chair.jpg" alt="A client in the chair during a cut" loading="lazy" style="object-position:50% 25%"><figcaption><b>In the chair</b><span>03</span></figcaption></button>
-    <button class="ph g4 reveal-img" data-lb="3"><img src="photos/counter.jpg" alt="The front counter with grooming products on the shelves" loading="lazy" style="object-position:50% 38%"><figcaption><b>The counter</b><span>04</span></figcaption></button>
-    <div class="ph g5"><div class="note"><p>Photos from The Brand's Google listing.</p><small>The team's own cut photos would slot in here too.</small></div></div>
-    <button class="ph g6 reveal-img" data-lb="4"><img src="photos/coffee.jpg" alt="A layered coffee on the arm of a branded barber chair" loading="lazy" style="object-position:50% 62%"><figcaption><b>The details</b><span>05</span></figcaption></button>
+    <button class="ph g4 reveal-img" data-lb="3"><img src="photos/counter.jpg" alt="A barber behind the front counter, with beard oils, clippers and grooming products on the shelves" loading="lazy" style="object-position:50% 38%"><figcaption><b>Beard oils and grooming gear</b><span>04</span></figcaption></button>
+    <div class="ph g5"><div class="note"><p>"Sky is the limit"</p><small>Written on the back wall, under the astronaut in the barber's chair.</small></div></div>
+    <button class="ph g6 reveal-img" data-lb="4"><img src="photos/coffee.jpg" alt="A layered coffee on the arm of a branded barber chair" loading="lazy" style="object-position:50% 62%"><figcaption><b>Coffee in the chair</b><span>05</span></figcaption></button>
     <button class="ph g7 reveal-img" data-lb="5"><img src="photos/water.jpg" alt="Two bottles of water with The Brand labels" loading="lazy" style="object-position:50% 48%"><figcaption><b>The Brand, on everything</b><span>06</span></figcaption></button>
+    <button class="ph g8 reveal-img" data-lb="6"><img src="photos/team.jpg" alt="The team in the shop with footballer Abdelmounaim Boutouil and his number 13 Sundowns shirt" loading="lazy" style="object-position:50% 55%"><figcaption><b>Abdelmounaim Boutouil's visit, June 2024</b><span>07</span></figcaption></button>
   </div>
 </div></section>
 
@@ -492,7 +503,7 @@ footer li button:hover{color:var(--brass2);padding-left:4px}
   <div class="menu-side">
     <div class="sec-label mono rv"><span>04</span><span>Service menu</span></div>
     <h2 class="h2 rv">The <em>menu.</em></h2>
-    <p class="lead rv" style="margin-top:16px">Tap a service to book it. Prices are placeholders until the shop shares the real menu. <span class="ph-tag">Placeholder prices</span></p>
+    <p class="lead rv" style="margin-top:16px">Tap a service to book it. Prices are placeholders until the shop shares its price list. <span class="ph-tag">Placeholder prices</span></p>
     <div class="img reveal-img"><img src="photos/chair.jpg" alt="" loading="lazy" style="object-position:50% 20%"></div>
   </div>
   <div id="menu-list"></div>
@@ -501,18 +512,18 @@ footer li button:hover{color:var(--brass2);padding-left:4px}
 <section class="auto" id="auto"><div class="wrap auto-grid">
   <div>
     <div class="sec-label mono rv"><span>05</span><span>After you book</span></div>
-    <h2 class="h2 rv">Booked. Confirmed. <em>Reminded.</em></h2>
-    <p class="lead rv" style="margin-top:16px">Every booking gets a WhatsApp confirmation straight away and reminders before the appointment. When the barbers are with clients, new messages still get an instant reply.</p>
+    <h2 class="h2 rv">Request it. We <em>confirm it.</em></h2>
+    <p class="lead rv" style="margin-top:16px">Your request goes to the booking screen in the shop. The team confirms by call, SMS or email, whichever you picked, and reminds you the day before.</p>
     <div class="tabs" role="tablist">
-      <button class="tab" role="tab" aria-selected="true" data-tab="confirm"><span class="k">01</span><b>Instant confirmation</b><p>Service, barber, day and time, sent the moment the booking lands.</p></button>
-      <button class="tab" role="tab" aria-selected="false" data-tab="remind"><span class="k">02</span><b>Reminders</b><p>The evening before and an hour before, with a quick way to move the time.</p></button>
-      <button class="tab" role="tab" aria-selected="false" data-tab="busy"><span class="k">03</span><b>Busy-hour replies</b><p>Every enquiry gets an answer and a way to book, even mid-cut.</p></button>
+      <button class="tab" role="tab" aria-selected="true" data-tab="confirm"><span class="k">01</span><b>Request received</b><p>You see straight away that your request went through.</p></button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="busy"><span class="k">02</span><b>The shop confirms</b><p>A barber checks the diary and confirms, or offers the next open time.</p></button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="remind"><span class="k">03</span><b>A reminder the day before</b><p>With the time, the barber and the number to call if plans change.</p></button>
     </div>
-    <p class="m-note" id="auto-src">Showing an example booking. Make your own booking and this phone updates with it.</p>
+    <p class="m-note" id="auto-src">Showing an example booking. Make your own request and this phone updates with it.</p>
   </div>
   <div class="rv">
     <div class="phone"><div class="screen">
-      <div class="wa-head"><span class="wa-av"><span class="code" data-code="9"></span></span><div><b>The Brand Barbershop</b><small>Business account</small></div></div>
+      <div class="wa-head"><span class="wa-av"><span class="code" data-code="9"></span></span><div><b>The Brand Barbershop</b><small>Text message</small></div></div>
       <div class="thread" id="thread" data-lenis-prevent></div>
       <div class="wa-foot"><span>Message</span><i></i></div>
     </div></div>
@@ -526,12 +537,12 @@ footer li button:hover{color:var(--brass2);padding-left:4px}
     <div class="txt">
       <div class="sec-label mono" style="margin:0"><span>06</span><span>Kids' cuts</span></div>
       <h2 class="h2" style="font-size:clamp(2.2rem,4.4vw,3.8rem)">Bring the <em>next one</em> in.</h2>
-      <p class="lead" style="font-size:.98rem">Customers on Google mention kids' cuts, a friendly team and skilful barbers. Book his slot right next to yours.</p>
+      <p class="lead" style="font-size:.98rem">Little ones are welcome in the chair. Customers on Google mention kids' cuts, a friendly team and skilful barbers. Book a kids' cut right next to yours.</p>
       <div class="said"><span>Kids' cuts</span><span>Friendly team</span><span>Skilful barbers</span></div>
       <div class="kid-list">
-        <div><span>01</span>Book back-to-back slots for you and him in one message.</div>
-        <div><span>02</span>Add a note for the barber: first cut, keep it short, a style he likes.</div>
-        <div><span>03</span>Get a reminder the evening before, so the slot fits around school.</div>
+        <div><span>01</span>Ask for back-to-back chairs in the note and come in together.</div>
+        <div><span>02</span>Tell the barber what to expect: first cut, keep it short, a style they like.</div>
+        <div><span>03</span>Get a reminder the day before, so the slot fits around school.</div>
       </div>
       <div><button class="btn btn-brass" data-book="kids">Book a kids' cut <span class="arr">→</span></button></div>
     </div>
@@ -541,14 +552,15 @@ footer li button:hover{color:var(--brass2);padding-left:4px}
 <section id="visit" style="padding-top:0"><div class="wrap">
   <div class="craft-head" style="margin-bottom:40px">
     <div><div class="sec-label mono rv"><span>07</span><span>Visit</span></div><h2 class="h2 rv">Find the <em>chair.</em></h2></div>
-    <p class="lead rv">Polofields Dr, Waterval City, Midrand. Tap the address for directions or the number to call.</p>
+    <p class="lead rv">Polofields Crossing, Polofields Dr, Waterval City, Midrand. Tap the address for directions or the number to call.</p>
   </div>
   <div class="visit-grid">
     <div class="vcard rv">
-      <a class="vrow" href="https://www.google.com/maps/search/?api=1&query=The+Brand+Barbershop+Waterfall+Polofields+Dr+Waterval+City+Midrand+2090" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><div><small>Address · directions</small><b>Polofields Dr, Waterval City, Midrand, 2090</b></div></a>
+      <a class="vrow" href="https://www.google.com/maps/search/?api=1&query=The+Brand+Barbershop+Waterfall+Polofields+Dr+Waterval+City+Midrand+2090" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><div><small>Address · directions</small><b>Polofields Crossing, Polofields Dr, Waterval City, Midrand, 2090</b></div></a>
       <button class="vrow" data-phone><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><div><small>Phone · call or copy</small><b>011 568 6783</b></div></button>
-      <div class="vrow" style="border:0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div style="flex:1"><small>Hours</small><b>Opens 8:30 am</b> <span class="ph-tag">Full hours placeholder</span>
-        <table class="hours"><tr><td>Monday to Friday</td><td>08:30 to __:__</td></tr><tr><td>Saturday</td><td>__:__ to __:__</td></tr><tr><td>Sunday</td><td>__:__ to __:__</td></tr></table></div></div>
+      <a class="vrow" data-mail target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><div style="min-width:0"><small>Email</small><b style="overflow-wrap:anywhere">dbrandbarbershop@gmail.com</b></div></a>
+      <div class="vrow" style="border:0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div style="flex:1"><small>Hours</small><b class="openline" id="openline"></b>
+        <table class="hours" id="hours"><tr data-d="1234"><td>Monday to Thursday</td><td>08:30 to 18:00</td></tr><tr data-d="5"><td>Friday</td><td>08:30 to 12:00, 13:30 to 18:00</td></tr><tr data-d="6"><td>Saturday <span class="ph-tag">Confirm with shop</span></td><td>09:00 to 16:00</td></tr><tr data-d="0"><td>Sunday</td><td>09:00 to 15:00</td></tr><tr data-d="h"><td>Public holidays</td><td>09:00 to 15:00</td></tr></table></div></div>
       <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px"><button class="btn btn-brass" data-book>Book a chair</button><a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=The+Brand+Barbershop+Waterfall+Polofields+Dr+Waterval+City+Midrand+2090" target="_blank" rel="noopener">Directions</a></div>
     </div>
     <div class="map rv"><iframe loading="lazy" title="Map to The Brand Barbershop" src="https://www.google.com/maps?q=The+Brand+Barbershop+Waterfall,+Polofields+Dr,+Waterval+City,+Midrand&output=embed"></iframe></div>
@@ -559,15 +571,16 @@ footer li button:hover{color:var(--brass2);padding-left:4px}
   <div class="f-cta"><h2 class="h2" style="max-width:12ch">Your chair is <em>waiting.</em></h2><button class="btn btn-brass" data-book>Book a chair <span class="arr">→</span></button></div>
   <div class="f-grid" id="fgrid">
     <div><a class="mark" href="#top"><b><sup>THE</sup>Brand</b><span class="code" data-code="20"></span><small>BARBERSHOP</small></a>
-      <p style="margin-top:20px;font-size:.88rem;color:var(--stone);max-width:30ch;font-weight:300">Polofields Dr, Waterval City, Midrand, 2090<br><button data-phone style="color:var(--bone);border-bottom:1px solid var(--brass);margin-top:6px">011 568 6783</button></p></div>
+      <p style="margin-top:20px;font-size:.88rem;color:var(--stone);max-width:30ch;font-weight:300">Polofields Crossing, Polofields Dr, Waterval City, Midrand, 2090<br><button data-phone style="color:var(--bone);border-bottom:1px solid var(--brass);margin-top:6px">011 568 6783</button></p>
+      <p class="soc" style="margin-top:14px;font-size:.88rem"><a href="https://www.instagram.com/thebrandbarbershop/" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/thebrandbarber" target="_blank" rel="noopener">Facebook</a><a data-mail target="_blank" rel="noopener" href="#">Email</a></p></div>
   </div>
   <div class="f-word" aria-hidden="true"><b>The Brand</b><span class="code" data-code="64"></span></div>
-  <div class="f-base"><span>© 2026 The Brand Barbershop · Waterfall</span><a href="bookings/" style="color:inherit;border-bottom:1px solid var(--brass)">Staff: barber bookings →</a><span>Sample website by ISO Ltd · Johannesburg</span></div>
+  <div class="f-base"><span>© 2026 The Brand Barbershop · Waterfall</span><a href="bookings/index.html" style="color:inherit;border-bottom:1px solid var(--brass)">Staff: booking screen →</a><span>Sample website by ISO Ltd · Johannesburg</span></div>
 </div></footer>
 
 <div class="dial" id="dial">
   <div class="dial-items">
-    <a class="dial-item glass wa" id="dial-wa" target="_blank" rel="noopener"><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14c-.2.6-1.3 1.2-1.8 1.2s-1 .3-3.4-.7a11 11 0 0 1-4.4-3.9c-.4-.6-1-1.7-1-2.9 0-1.2.6-1.8.9-2.1.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.8-.1 1.5z"/></svg></span><span>WhatsApp<small>Chat to book</small></span></a>
+    <a class="dial-item glass wa" data-mail target="_blank" rel="noopener"><span class="ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><span>Email<small>Ask a question</small></span></a>
     <button class="dial-item glass" data-phone><span class="ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span><span>Call<small>011 568 6783</small></span></button>
     <a class="dial-item glass" href="https://www.google.com/maps/search/?api=1&query=The+Brand+Barbershop+Waterfall+Polofields+Dr+Waterval+City+Midrand+2090" target="_blank" rel="noopener"><span class="ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/></svg></span><span>Directions<small>Waterval City, Midrand</small></span></a>
   </div>
@@ -586,14 +599,20 @@ footer li button:hover{color:var(--brass2);padding-left:4px}
       <p class="count" id="svc-count">0 selected</p>
     </div>
     <div class="step" data-s="2"><h4>Your barber</h4><p class="sub">Placeholder names until the team shares theirs.</p><div class="opts" id="barber-opts"></div></div>
-    <div class="step" data-s="3"><h4>Day and time</h4><p class="sub">Example slots from 8:30 am. Real slots follow the shop's hours once confirmed.</p><div class="days" id="days"></div><div class="times" id="times"></div></div>
+    <div class="step" data-s="3"><h4>Day and time</h4><p class="sub">Times follow the shop's opening hours. Crossed-out times are taken or have passed.</p><div class="days" id="days"></div><div class="times" id="times"></div></div>
     <div class="step" data-s="4">
-      <h4>Last details</h4><p class="sub">This message opens in WhatsApp, ready to send.</p>
-      <label class="field"><span>Your name</span><input id="bk-name" autocomplete="given-name" placeholder="Your name"></label>
+      <h4>How do we reach you?</h4><p class="sub">The shop uses this to confirm your chair, and for nothing else.</p>
+      <div class="prefs" id="prefs"><button class="opt rad" data-pref="call" aria-pressed="false"><span class="bx"></span>Call me</button><button class="opt rad" data-pref="sms" aria-pressed="true"><span class="bx"></span>SMS me</button><button class="opt rad" data-pref="email" aria-pressed="false"><span class="bx"></span>Email me</button></div>
+      <label class="field"><span>Your name</span><input id="bk-name" autocomplete="name" placeholder="Your name"></label>
+      <div class="two"><label class="field"><span id="lb-phone">Cell number</span><input id="bk-phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="e.g. 082 123 4567"></label>
+      <label class="field"><span id="lb-email">Email (optional)</span><input id="bk-email" type="email" autocomplete="email" placeholder="you@example.com"></label></div>
       <label class="field"><span>Note for the barber (optional)</span><textarea id="bk-note" rows="2" placeholder="Keep the top long, booking for my son too, etc."></textarea></label>
-      <div class="preview" id="bk-prev"></div>
-      <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn btn-ghost" id="bk-copy">Copy message</button><a class="btn btn-brass" id="bk-wa" target="_blank" rel="noopener">Open WhatsApp</a></div>
-      <p class="m-note">You choose the chat when WhatsApp opens. <span class="ph-tag">Shop WhatsApp number placeholder</span></p>
+      <p class="m-note">This is a request. Your chair is booked once the shop confirms.</p>
+    </div>
+    <div class="step" data-s="5">
+      <h4 id="ok-t">Request sent.</h4><p class="sub" id="ok-s"></p>
+      <dl class="recap" id="ok-dl"></dl>
+      <div class="demo-note"><b>This is a sample site.</b> Your request went to the demo booking screen in this browser, not to the shop. For a real booking, call <a href="tel:+27115686783">011 568 6783</a>.<br><a href="bookings/index.html" target="_blank" rel="noopener">See it land on the booking screen →</a></div>
     </div>
     <div class="m-foot"><p class="err" id="bk-err" aria-live="polite"></p><button class="btn btn-ghost" id="bk-back">Back</button><button class="btn btn-brass" id="bk-next">Continue</button></div>
   </div>
@@ -605,7 +624,8 @@ footer li button:hover{color:var(--brass2);padding-left:4px}
     <div class="sheet-list">
       <a href="tel:+27115686783"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span>Call now<small>Waterfall shop landline</small></span></a>
       <button id="copy-num"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></svg><span>Copy number<small>011 568 6783</small></span></button>
-      <a id="ph-wa" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z"/></svg><span>WhatsApp instead<small>Send a booking message</small></span></a>
+      <a data-mail target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>Email instead<small>dbrandbarbershop@gmail.com</small></span></a>
+      <button data-book data-close><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span>Request a chair<small>The shop gets back to you</small></span></button>
     </div>
   </div>
 </div>
@@ -622,9 +642,9 @@ footer li button:hover{color:var(--brass2);padding-left:4px}
 
 <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
 <script>
-const WA_NUMBER=''; // PLACEHOLDER: the shop's WhatsApp number, e.g. '2771xxxxxxx'. Empty = visitor picks the chat.
+const EMAIL='dbrandbarbershop@gmail.com',PHONE='011 568 6783';
 const SHOP='The Brand Barbershop';
-const waLink=t=>'https://wa.me/'+WA_NUMBER+'?text='+encodeURIComponent(t);
+const readLS=k=>{try{return JSON.parse(localStorage.getItem(k)||'null')}catch(e){return null}};
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const OG=location.search.includes('og');
@@ -639,15 +659,22 @@ $$('[data-code]').forEach((el,k)=>{el.innerHTML=bars(+el.dataset.code,11+k).map(
 $('#intro-code').innerHTML=bars(34,5).map((w,i)=>`<i style="width:${w*2}px;animation-delay:${i*14}ms"></i>`).join('');
 
 /* data */
-const CUTS={skin:{label:'Skin fade',svc:'fade'},taper:{label:'Low taper',svc:'taper'},buzz:{label:'Buzz cut',svc:'buzz'},waves:{label:'360 waves',svc:'waves'},twists:{label:'Twists on top',svc:'twists'},shave:{label:'Head shave',svc:'shave'}};
+const CUTS={skin:{label:'Skin fade',svc:'fade'},taper:{label:'Low taper',svc:'fade'},buzz:{label:'Buzz cut',svc:'haircut'},shave:{label:'Head shave',svc:'shave'}};
 const BEARDS={clean:{label:'Clean shave'},stubble:{label:'Stubble'},boxed:{label:'Boxed beard'},full:{label:'Full beard'},goatee:{label:'Goatee'}};
+/* services: from the shop's Polofields Crossing listing, its own posts and its photos */
 const SERVICES=[
- ['Cuts',[['haircut','Haircut','Cut and style, finished clean'],['fade','Skin fade','Blended down to the skin'],['taper','Taper','Tidy taper at the neckline and sides'],['buzz','Buzz cut','One length, clippers all over'],['waves','360 waves','Short, even top for waves'],['twists','Twists on top','Faded sides, texture on top'],['shave','Head shave','Smooth all over']]],
- ['Beard',[['beard','Beard trim','Length taken down and shaped'],['shape','Beard shape-up','Sharp cheek and neck lines'],['stubble','Stubble tidy','Even stubble, clean edges']]],
- ['Young gents & details',[['kids',"Kids' cut",'For the young ones'],['lineup','Line-up','Crisp edges at the hairline'],['part','Hard part','Shaved part line']]]
+ ['Hair',[['haircut','Haircut','Cut and style, finished clean'],['fade','Fade','Blended down clean at the sides and back'],['shave','Head shave','Smooth all over'],['kids',"Kids' cut",'For the young ones']]],
+ ['Beard & shave',[['beard','Beard trim','Length taken down and shaped'],['hotshave','Hot towel shave','Warm towels and a close, classic shave']]],
+ ['Face',[['facial','Facial','A clean-up for the skin'],['wax','Nose & ear waxing','Quick and tidy']]]
 ];
 const SVC=Object.fromEntries(SERVICES.flatMap(g=>g[1]).map(x=>[x[0],x[1]]));
-const BARBERS=[['any','Any available barber','Fastest slot'],['b1','Barber 1','Placeholder'],['b2','Barber 2','Placeholder'],['b3','Barber 3','Placeholder']];
+const BARBERS=()=>[['any','Any available barber','Fastest slot'],...((readLS('tb-settings-v2')||{}).barbers||[{id:'b1',name:'Barber 1'},{id:'b2',name:'Barber 2'},{id:'b3',name:'Barber 3'}]).map(b=>[b.id,b.name,/^Barber \d/.test(b.name)?'Placeholder':'Barber'])];
+/* opening hours in minutes. Source: Polofields Crossing + Google. Saturday differs between them, so this uses the hours both agree on. */
+const HOURS={0:[[540,900]],1:[[510,1080]],2:[[510,1080]],3:[[510,1080]],4:[[510,1080]],5:[[510,720],[810,1080]],6:[[540,960]],h:[[540,900]]};
+const HOLIDAYS=['2026-12-16','2026-12-25','2026-12-26','2027-01-01','2027-03-21','2027-03-22','2027-03-26','2027-03-29','2027-04-27','2027-05-01','2027-06-16','2027-08-09','2027-09-24','2027-12-16','2027-12-25','2027-12-26','2027-12-27'];
+const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const dayKey=d=>HOLIDAYS.includes(iso(d))?'h':d.getDay();
+const hhmm=m=>String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0');
 const style={cut:'skin',beard:'boxed',part:false,lineup:true,kid:false};
 const lookText=()=>{const a=[CUTS[style.cut].label,BEARDS[style.beard].label];if(style.part)a.push('hard part');if(!style.lineup)a.push('soft hairline');if(style.kid)a.push('young gent');return a.join(' · ')};
 const emit=()=>document.dispatchEvent(new CustomEvent('style',{detail:{...style}}));
@@ -658,10 +685,10 @@ if(window.Lenis&&!RM){lenis=new Lenis({lerp:.085});const r=t=>{lenis.raf(t);requ
 const lock=on=>{document.body.classList.toggle('locked',on);lenis&&(on?lenis.stop():lenis.start())};
 $$('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const t=$(a.getAttribute('href'));if(!t)return;e.preventDefault();lenis?lenis.scrollTo(t,{offset:-70}):t.scrollIntoView({behavior:RM?'auto':'smooth'})}));
 const copy=async(t,msg)=>{try{await navigator.clipboard.writeText(t)}catch(e){const x=document.createElement('textarea');x.value=t;document.body.appendChild(x);x.select();document.execCommand('copy');x.remove()}toast(msg)};
-addEventListener('scroll',()=>$('#nav').classList.toggle('stuck',scrollY>30),{passive:true});
+const onS=()=>{$('#nav').classList.toggle('stuck',scrollY>30);$('#dial').classList.toggle('away',scrollY<innerHeight*.35)};addEventListener('scroll',onS,{passive:true});onS();
 
 /* ticker */
-(()=>{const items=['Skin fades','<em>Tapers</em>','Beard shape-ups','<em>Line-ups</em>','360 waves','<em>Kids\' cuts</em>','Hard parts'];const one=items.map(t=>`<span>${t}<i><b></b><b></b><b></b><b></b><b></b></i></span>`).join('');$('#tk').innerHTML=one+one})();
+(()=>{const items=['Haircuts','<em>Fades</em>','Hot towel shaves','<em>Beard trims</em>','Head shaves','<em>Kids\' cuts</em>','Facials','<em>Nose & ear waxing</em>'];const one=items.map(t=>`<span>${t}<i><b></b><b></b><b></b><b></b><b></b></i></span>`).join('');$('#tk').innerHTML=one+one})();
 
 /* hero scan lens: monochrome photo, a brass ring reveals it in colour */
 (()=>{const hero=$('.hero'),col=$('#col-img'),ring=$('#lens');
@@ -695,7 +722,7 @@ $$('.hs').forEach(h=>h.addEventListener('click',()=>{const z=h.dataset.zone,map=
  const el=$(map[z]);el.classList.remove('flash');void el.offsetWidth;el.classList.add('flash');if(innerWidth<980)el.scrollIntoView({behavior:RM?'auto':'smooth',block:'center'})}));
 
 /* statement fill */
-(()=>{const p=$('#fill');const w=p.textContent.split(' ');p.innerHTML=w.map(x=>`<span${/confirmation|reminder/i.test(x)?' class="b"':''}>${x}</span>`).join(' ');const sp=$$('span',p);
+(()=>{const p=$('#fill');const w=p.textContent.split(' ');p.innerHTML=w.map(x=>`<span${/2020|good/i.test(x)?' class="b"':''}>${x}</span>`).join(' ');const sp=$$('span',p);
  const upd=()=>{const r=p.getBoundingClientRect();const pr=RM?1:Math.min(1,Math.max(0,(innerHeight*.85-r.top)/(r.height+innerHeight*.3)));const n=Math.round(pr*sp.length);sp.forEach((s,i)=>s.classList.toggle('on',i<n))};addEventListener('scroll',upd,{passive:true});upd()})();
 
 /* menu + footer */
@@ -707,18 +734,25 @@ const openOv=id=>{$(id).classList.add('open');lock(true)};
 const closeOv=el=>{el.classList.remove('open');if(!$$('.ov.open').length&&!$('#lb').classList.contains('open'))lock(false)};
 $$('.ov').forEach(o=>o.addEventListener('click',e=>{if(e.target===o||e.target.closest('[data-close]'))closeOv(o)}));
 addEventListener('keydown',e=>{if(e.key==='Escape'){$$('.ov.open').forEach(closeOv);closeDial()}});
-const genericMsg=()=>`Hi ${SHOP}, I'd like to book a cut. When do you have a gap?`;
-document.addEventListener('click',e=>{if(e.target.closest('[data-phone]')){closeDial();$('#ph-wa').href=waLink(genericMsg());openOv('#ph')}});
+const mailLink=(s,b)=>'https://mail.google.com/mail/?view=cm&fs=1&to='+EMAIL+'&su='+encodeURIComponent(s)+'&body='+encodeURIComponent(b);
+$$('[data-mail]').forEach(a=>a.href=mailLink('Question for '+SHOP,'Hi '+SHOP+',\n\n'));
+document.addEventListener('click',e=>{if(e.target.closest('[data-phone]')){closeDial();openOv('#ph')}});
 $('#copy-num').addEventListener('click',()=>copy('011 568 6783','Number copied'));
 const dial=$('#dial');const closeDial=()=>{dial.classList.remove('open');$('#dial-btn').setAttribute('aria-expanded','false')};
-$('#dial-wa').href=waLink(genericMsg());
+(()=>{const n=new Date(new Date().toLocaleString('en-US',{timeZone:'Africa/Johannesburg'})),k=dayKey(n),m=n.getHours()*60+n.getMinutes(),r=HOURS[k],cur=r.find(x=>m>=x[0]&&m<x[1]),nx=r.find(x=>x[0]>m);
+ const el=$('#openline');el.classList.toggle('on',!!cur);
+ if(cur)el.textContent='Open now · closes '+hhmm(cur[1]);else if(nx)el.textContent='Closed · opens '+hhmm(nx[0]);else{const t=new Date(n);t.setDate(t.getDate()+1);el.textContent='Closed · opens tomorrow '+hhmm(HOURS[dayKey(t)][0][0])}
+ $$('#hours tr').forEach(t=>t.classList.toggle('now',t.dataset.d.includes(String(k))))})();
 $('#dial-btn').addEventListener('click',e=>{e.stopPropagation();const o=dial.classList.toggle('open');$('#dial-btn').setAttribute('aria-expanded',o)});
 document.addEventListener('click',e=>{if(!e.target.closest('#dial'))closeDial()});
 
 /* booking wizard */
-const bk={step:1,svcs:new Set(),other:'',useLook:false,barber:null,day:null,time:null};
+const bk={step:1,svcs:new Set(),other:'',useLook:false,barber:null,day:null,time:null,pref:'sms'};
 const jhbNow=()=>new Date(new Date().toLocaleString('en-US',{timeZone:'Africa/Johannesburg'}));
-const SLOTS=[];for(let m=8*60+30;m<=17*60;m+=30)SLOTS.push(String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0'));
+const slotsFor=d=>HOURS[dayKey(d)].flatMap(([a,b])=>{const o=[];for(let m=a;m<=b-30;m+=30)o.push(m);return o});
+/* a time is taken when the chosen barber (or every barber) already has a booking in the shop's diary */
+function taken(d,m){const all=readLS('tb-bookings-v2');if(!all)return false;const day=iso(d),ids=bk.barber&&bk.barber!=='any'?[bk.barber]:BARBERS().slice(1).map(b=>b[0]);
+ return ids.every(id=>all.some(b=>b.barber===id&&b.date===day&&!['cancelled','noshow'].includes(b.status)&&b.start<m+30&&m<b.start+b.dur))}
 function renderSvc(){const all=[...SERVICES.flatMap(g=>g[1]),['notsure','Not sure yet'],['other','Other']];
  $('#svc-opts').innerHTML=all.map(([id,n])=>`<button class="opt" data-svc="${id}" aria-pressed="${bk.svcs.has(id)}"><span class="bx"></span>${n}</button>`).join('');
  $('#svc-other').classList.toggle('on',bk.svcs.has('other'));$('#svc-count').textContent=bk.svcs.size+' selected';
@@ -728,64 +762,73 @@ $('#svc-opts').addEventListener('click',e=>{const b=e.target.closest('[data-svc]
  renderSvc();if(id==='other'&&bk.svcs.has('other'))setTimeout(()=>$('#svc-other-in').focus(),50)});
 $('#svc-other-in').addEventListener('input',e=>bk.other=e.target.value);
 $('#carry-x').addEventListener('click',()=>{bk.useLook=false;renderSvc()});
-function renderBarbers(){$('#barber-opts').innerHTML=BARBERS.map(([id,n,s])=>`<button class="opt rad" data-barber="${id}" aria-pressed="${bk.barber===id}"><span class="bx"></span><span>${n}<small>${s}</small></span></button>`).join('')}
+function renderBarbers(){$('#barber-opts').innerHTML='';BARBERS().forEach(([id,n,s])=>{const b=document.createElement('button');b.className='opt rad';b.dataset.barber=id;b.setAttribute('aria-pressed',bk.barber===id);b.innerHTML='<span class="bx"></span><span><span></span><small></small></span>';b.lastChild.firstChild.textContent=n;b.lastChild.lastChild.textContent=s;$('#barber-opts').append(b)})}
 $('#barber-opts').addEventListener('click',e=>{const b=e.target.closest('[data-barber]');if(!b)return;bk.barber=b.dataset.barber;renderBarbers()});
 function renderDays(){const now=jhbNow();const out=[];for(let i=0;i<10;i++)out.push(new Date(now.getFullYear(),now.getMonth(),now.getDate()+i));
  $('#days').innerHTML=out.map((d,i)=>{const k=d.toDateString();return `<button class="day" data-day="${k}" aria-pressed="${bk.day===k}"><small>${i===0?'Today':i===1?'Tmrw':d.toLocaleDateString('en-ZA',{weekday:'short'})}</small><b>${d.getDate()}</b><small>${d.toLocaleDateString('en-ZA',{month:'short'})}</small></button>`}).join('');renderTimes()}
 function renderTimes(){const now=jhbNow();const today=bk.day===now.toDateString();const nm=now.getHours()*60+now.getMinutes();
- $('#times').innerHTML=bk.day?SLOTS.map(t=>{const [h,m]=t.split(':').map(Number);const past=today&&h*60+m<=nm+20;if(past&&bk.time===t)bk.time=null;return `<button class="time" data-time="${t}" aria-pressed="${bk.time===t}" ${past?'disabled':''}>${t}</button>`}).join(''):'<p class="sub" style="grid-column:1/-1">Pick a day to see times.</p>'}
+ if(!bk.day){$('#times').innerHTML='<p class="sub" style="grid-column:1/-1">Pick a day to see times.</p>';return}
+ const d=new Date(bk.day);$('#times').innerHTML=slotsFor(d).map(m=>{const t=hhmm(m),off=(today&&m<=nm+20)||taken(d,m);if(off&&bk.time===t)bk.time=null;return `<button class="time" data-time="${t}" aria-pressed="${bk.time===t}" ${off?'disabled':''}>${t}</button>`}).join('')+(dayKey(d)==='h'?'<p class="sub" style="grid-column:1/-1;margin:6px 0 0">Public holiday hours.</p>':'')}
 $('#days').addEventListener('click',e=>{const b=e.target.closest('[data-day]');if(!b)return;bk.day=b.dataset.day;$$('.day').forEach(x=>x.setAttribute('aria-pressed',x===b));renderTimes()});
 $('#times').addEventListener('click',e=>{const b=e.target.closest('[data-time]');if(!b||b.disabled)return;bk.time=b.dataset.time;$$('.time').forEach(x=>x.setAttribute('aria-pressed',x===b))});
 const fmtDay=k=>{const d=new Date(k);const diff=Math.round((d-new Date(jhbNow().toDateString()))/864e5);return (diff===0?'Today, ':diff===1?'Tomorrow, ':'')+d.toLocaleDateString('en-ZA',{weekday:'short',day:'numeric',month:'short'})};
 const svcText=()=>[...bk.svcs].map(id=>id==='other'?(bk.other||'Other'):id==='notsure'?'Not sure yet':SVC[id]).join(', ');
-const barberText=()=>bk.barber==='any'?'Any available barber':(BARBERS.find(b=>b[0]===bk.barber)||[])[1];
-function buildMsg(){const name=$('#bk-name').value.trim(),note=$('#bk-note').value.trim();
- let m=`Hi ${SHOP}, I'd like to book a chair.\nService: ${svcText()}`;if(bk.useLook)m+=`\nStyle: ${lookText()}`;
- m+=`\nBarber: ${barberText()}\nWhen: ${fmtDay(bk.day)} at ${bk.time}`;if(name)m+=`\nName: ${name}`;if(note)m+=`\nNote: ${note}`;return m}
-function refreshPrev(){const m=buildMsg();$('#bk-prev').textContent=m;$('#bk-wa').href=waLink(m)}
-$('#bk-name').addEventListener('input',refreshPrev);$('#bk-note').addEventListener('input',refreshPrev);
+const barberText=()=>(BARBERS().find(b=>b[0]===bk.barber)||[])[1];
+const prefText={call:'a call',sms:'an SMS',email:'an email'};
+function setPref(p){bk.pref=p;$$('#prefs [data-pref]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.pref===p));$('#lb-phone').textContent=p==='email'?'Cell number (optional)':'Cell number';$('#lb-email').textContent=p==='email'?'Email':'Email (optional)'}
+$('#prefs').addEventListener('click',e=>{const b=e.target.closest('[data-pref]');if(b)setPref(b.dataset.pref)});
 function showStep(n){bk.step=n;$$('#bk .step').forEach(s=>s.classList.toggle('on',+s.dataset.s===n));$$('#bk-prog i').forEach((i,k)=>i.classList.toggle('on',k<n));
- $('#bk-back').style.visibility=n>1?'visible':'hidden';$('#bk-next').style.display=n<4?'':'none';$('#bk-err').textContent='';if(n===4)refreshPrev();$('#bk .modal').scrollTop=0}
+ $('#bk-back').style.visibility=n>1&&n<5?'visible':'hidden';$('#bk-next').textContent=n===4?'Send request':n===5?'Done':'Continue';$('#bk-err').textContent='';if(n===3)renderTimes();$('#bk .modal').scrollTop=0}
+/* sends the request to the shop's booking screen. Sample: shared through this browser. Live version: swap this for the online database. */
+function sendRequest(r){const q=readLS('tb-inbox-v1')||[];q.push(r);try{localStorage.setItem('tb-inbox-v1',JSON.stringify(q));return true}catch(e){return false}}
 $('#bk-next').addEventListener('click',()=>{const err=$('#bk-err');
  if(bk.step===1){if(!bk.svcs.size&&!bk.useLook)return err.textContent='Pick at least one service to continue.';if(bk.svcs.has('other')&&!bk.other.trim())return err.textContent='Tell us what the "Other" service is.';if(!bk.svcs.size)bk.svcs.add('haircut')}
  if(bk.step===2&&!bk.barber)return err.textContent='Pick a barber, or choose "Any available barber".';
  if(bk.step===3&&(!bk.day||!bk.time))return err.textContent=!bk.day?'Pick a day first.':'Pick a time for that day.';
+ if(bk.step===5)return closeOv($('#bk'));
+ if(bk.step===4){const name=$('#bk-name').value.trim(),phone=$('#bk-phone').value.trim(),email=$('#bk-email').value.trim(),note=$('#bk-note').value.trim(),dg=phone.replace(/[^\d]/g,'');
+  if(!name)return err.textContent='Add your name so the barber knows who to expect.';
+  if((bk.pref!=='email'||phone)&&!/^(0[1-9]\d{8}|27[1-9]\d{8})$/.test(dg))return err.textContent='Check the cell number. It should have 10 digits, like 082 123 4567.';
+  if((bk.pref==='email'||email)&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email))return err.textContent='Check the email address.';
+  const [h,m]=bk.time.split(':').map(Number),extra=[...bk.svcs].includes('other')?'Asked for: '+bk.other.trim():bk.svcs.has('notsure')?'Not sure yet, wants advice':'';
+  const ok=sendRequest({client:name,phone,email,pref:bk.pref,services:[...bk.svcs].filter(s=>SVC[s]),style:bk.useLook?lookText():'',barber:bk.barber,date:iso(new Date(bk.day)),start:h*60+m,note:[note,extra].filter(Boolean).join(' · '),created:Date.now()});
+  if(!ok)return err.textContent='That did not go through. Please call '+PHONE+' to book.';
+  lastBooking={name,svc:svcText(),look:bk.useLook?lookText():'',barber:barberText(),when:fmtDay(bk.day)+' at '+bk.time,time:bk.time};
+  $('#ok-t').textContent='Request sent, '+name.split(' ')[0]+'.';$('#ok-s').textContent='On the live site, the shop would confirm with '+prefText[bk.pref]+'.';
+  const dl=$('#ok-dl');dl.innerHTML='';[['Service',svcText()],bk.useLook&&['Style',lookText()],['Barber',barberText()],['When',lastBooking.when],['Reply by',bk.pref==='email'?email:(bk.pref==='call'?'Call, ':'SMS, ')+phone]].filter(Boolean).forEach(([k,v])=>{const a=document.createElement('dt'),b=document.createElement('dd');a.textContent=k;b.textContent=v;dl.append(a,b)});
+  $('#auto-src').textContent='Showing your request: this is how the messages would read.';playThread(curTab)}
  showStep(bk.step+1)});
 $('#bk-back').addEventListener('click',()=>showStep(Math.max(1,bk.step-1)));
-$('#bk-copy').addEventListener('click',()=>copy(buildMsg(),'Message copied'));
-$('#bk-wa').addEventListener('click',()=>{lastBooking={name:$('#bk-name').value.trim(),svc:svcText(),look:bk.useLook?lookText():'',barber:barberText(),when:fmtDay(bk.day)+' at '+bk.time,time:bk.time,msg:buildMsg()};$('#auto-src').textContent='Showing your booking: this is what the automatic replies would send back.';playThread(curTab)});
 function openBooking(src){bk.svcs=new Set();bk.other='';$('#svc-other-in').value='';bk.useLook=false;
- if(src==='lab'){bk.useLook=true;bk.svcs.add(CUTS[style.cut].svc);if(style.beard!=='clean')bk.svcs.add(style.beard==='stubble'?'stubble':(style.beard==='boxed'||style.beard==='goatee')?'shape':'beard');if(style.part)bk.svcs.add('part');if(style.kid)bk.svcs.add('kids')}
+ if(src==='lab'){bk.useLook=true;bk.svcs.add(CUTS[style.cut].svc);if(style.beard!=='clean')bk.svcs.add('beard');if(style.kid){bk.svcs.delete(CUTS[style.cut].svc);bk.svcs.add('kids')}}
  else if(src==='kids')bk.svcs.add('kids');else if(src&&src.startsWith('svc:'))bk.svcs.add(src.slice(4));
  renderSvc();renderBarbers();renderDays();showStep(1);closeDial();openOv('#bk')}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-book]');if(b){e.preventDefault();openBooking(b.dataset.book)}});
 
-/* whatsapp mock */
+/* text message mock */
 let lastBooking=null,curTab='confirm',playId=0;
-const example=()=>{const d=jhbNow();d.setDate(d.getDate()+2);return{name:'',svc:'Skin fade, Beard shape-up',look:'',barber:'Barber 1',when:d.toLocaleDateString('en-ZA',{weekday:'short',day:'numeric',month:'short'})+' at 10:30',time:'10:30'}};
-const hi=b=>b.name?`Hi ${b.name}`:'Hi there';
-function scripts(b){const msg=b.msg||`Hi ${SHOP}, I'd like to book a chair.\nService: ${b.svc}\nBarber: ${b.barber}\nWhen: ${b.when}`;
- const [h,m]=b.time.split(':').map(Number);const hb=String(h-1).padStart(2,'0')+':'+String(m).padStart(2,'0');
- return{
-  confirm:[['out',msg,'10:02'],['typing'],['in',`${hi(b)}, you're booked.\n${b.svc}${b.look?'\nStyle: '+b.look:''}\nWith: ${b.barber}\nWhen: ${b.when}\n\n${SHOP}, Polofields Dr, Waterval City.\nReply 1 to confirm or 2 to change the time.`,'10:02',1],['out','1','10:03'],['typing'],['in','Confirmed. See you then.','10:03',1]],
-  remind:[['sys','Evening before · 18:00'],['in',`${hi(b)}, a reminder about your ${b.svc.split(',')[0].toLowerCase()} tomorrow at ${b.time} with ${b.barber}.\nReply 2 if you need to move it.`,'18:00',1],['sys','1 hour before'],['in',`Your chair is ready in an hour.\nDirections: [Google Maps link]`,hb,1],['out','On my way','']],
-  busy:[['sys','Saturday · busy hour'],['out','Hi, do you have a gap today for a fade?','11:14'],['typing'],['in',`Hi, thanks for messaging ${SHOP}. Our barbers are with clients right now, so here's the quickest way in:\n\n1. Book an open slot online: [booking link]\n2. Or reply with a time that suits you and a barber will confirm as soon as they're free.`,'11:14',1],['out','Around 3 works','11:15'],['typing'],['in','Noted: today around 15:00 for a fade. A barber will confirm shortly.','11:15',1]]}}
+const example=()=>{const d=jhbNow();d.setDate(d.getDate()+2);return{name:'',svc:'Fade, Beard trim',look:'',barber:'Barber 1',when:d.toLocaleDateString('en-ZA',{weekday:'short',day:'numeric',month:'short'})+' at 10:30',time:'10:30'}};
+const hi=b=>b.name?`Hi ${b.name.split(' ')[0]}`:'Hi there';
+function scripts(b){return{
+  confirm:[['sys','You send the request'],['typing'],['in',`${hi(b)}, we've got your request.\n${b.svc}${b.look?'\nStyle: '+b.look:''}\nWith: ${b.barber}\nWhen: ${b.when}\n\nWe'll confirm shortly. ${SHOP}`,'10:02',1]],
+  busy:[['sys','A barber checks the diary'],['typing'],['in',`${hi(b)}, you're booked.\n${b.when} with ${b.barber}.\n\nPolofields Crossing, Polofields Dr.\nNeed to change it? Call ${PHONE}.`,'10:15',2]],
+  remind:[['sys','The day before'],['typing'],['in',`${hi(b)}, a reminder from ${SHOP}: ${b.svc.split(',')[0]} tomorrow at ${b.time} with ${b.barber}.\n\nCan't make it? Call ${PHONE} and we'll move it.`,'09:00',2]]}}
 const wait=ms=>new Promise(r=>setTimeout(r,ms));
 async function playThread(tab){const id=++playId;const th=$('#thread');th.innerHTML='';
  for(const it of scripts(lastBooking||example())[tab]){if(id!==playId)return;
   if(it[0]==='typing'){if(RM)continue;const t=document.createElement('div');t.className='typing';t.innerHTML='<i></i><i></i><i></i>';th.appendChild(t);th.scrollTop=th.scrollHeight;await wait(900);t.remove();continue}
   const el=document.createElement('div');
-  if(it[0]==='sys'){el.className='sys';el.textContent=it[1]}else{el.className='msg '+it[0];if(it[3])el.innerHTML='<span class="auto-l">Automatic reply</span>';el.appendChild(document.createTextNode(it[1]));const tm=document.createElement('time');tm.textContent=it[2];el.appendChild(tm)}
+  if(it[0]==='sys'){el.className='sys';el.textContent=it[1]}else{el.className='msg '+it[0];if(it[3])el.innerHTML=`<span class="auto-l">${it[3]===1?'Shown on the website':'Sent from the booking screen'}</span>`;el.appendChild(document.createTextNode(it[1]));const tm=document.createElement('time');tm.textContent=it[2];el.appendChild(tm)}
   if(id!==playId)return;th.appendChild(el);th.scrollTop=th.scrollHeight;if(!RM)await wait(it[0]==='out'?700:500)}}
 $$('.tab').forEach(t=>t.addEventListener('click',()=>{curTab=t.dataset.tab;$$('.tab').forEach(x=>x.setAttribute('aria-selected',x===t));playThread(curTab)}));
 new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){playThread(curTab);o.disconnect()}},{threshold:.3}).observe($('.phone'));
 
 /* lightbox */
-(()=>{const items=[['photos/fade.jpg','The blend'],['photos/interior.jpg','The floor'],['photos/chair.jpg','In the chair'],['photos/counter.jpg','The counter'],['photos/coffee.jpg','The details'],['photos/water.jpg','The Brand, on everything']];
+(()=>{const G='Google listing',items=[['photos/fade.jpg','The blend',G],['photos/interior.jpg','The floor',G],['photos/chair.jpg','In the chair',G],['photos/counter.jpg','Beard oils and grooming gear',G],['photos/coffee.jpg','Coffee in the chair',G],['photos/water.jpg','The Brand, on everything',G],['photos/team.jpg',"Abdelmounaim Boutouil's visit, June 2024",'Instagram']];
  const lb=$('#lb'),img=$('#lb-img'),st=$('#lb-stage');let i=0,s=1,x=0,y=0;const pts=new Map();let start=null,pinch=null,lastTap=0;
  const apply=()=>{img.style.transform=`translate(${x}px,${y}px) scale(${s})`;$('#lb-pct').textContent=Math.round(s*100)+'%'};
  const zoom=ns=>{s=Math.min(5,Math.max(1,ns));if(s===1){x=0;y=0}apply()};
- const show=n=>{i=(n+items.length)%items.length;img.src=items[i][0];img.alt=items[i][1];$('#lb-cap').innerHTML=`${items[i][1]}<small>${i+1} of ${items.length} · from their Google listing</small>`;s=1;x=0;y=0;apply()};
+ const show=n=>{i=(n+items.length)%items.length;img.src=items[i][0];img.alt=items[i][1];$('#lb-cap').innerHTML=`${items[i][1]}<small>${i+1} of ${items.length} · from their ${items[i][2]}</small>`;s=1;x=0;y=0;apply()};
  const open=n=>{lb.classList.add('open');lock(true);show(n)};const close=()=>{lb.classList.remove('open');lock(false)};
  document.addEventListener('click',e=>{const b=e.target.closest('[data-lb]');if(b)open(+b.dataset.lb)});
  $('#lb-x').onclick=close;$('#lb-p').onclick=()=>show(i-1);$('#lb-n').onclick=()=>show(i+1);$('#lb-pl').onclick=()=>zoom(s*1.3);$('#lb-m').onclick=()=>zoom(s/1.3);
